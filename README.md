@@ -17,6 +17,7 @@ This project will compare single-agent research with parallel company specialist
 7. Run [02C.1A · Financial retrieval validation](notebooks/01_Knowledge_Foundation/02C_1A_Financial_Retrieval_Validation.ipynb) to check scope, source records, reporting periods and release decisions across [25 synthetic cases](evaluation/golden_dataset/financial_02c_1a.json).
 8. Run [02C.2 · Integrated hybrid retrieval](notebooks/01_Knowledge_Foundation/02C_2_Integrated_Hybrid_Retrieval.ipynb) to link financial claims with retrieved filing passages. The [integration guide](docs/integrated-retrieval.md) covers parallel retrieval, calculation dependencies and separate public examples.
 9. Run [02C.3 · Integrated evidence validation and evaluation](notebooks/01_Knowledge_Foundation/02C_3_Integrated_Evidence_Validation_and_Evaluation.ipynb) to replay calculations, check filing inputs and score what specialists receive across 30 offline cases. See the [validation guide](docs/evidence-validation.md).
+10. Run [02C.3A · Evidence reliability and retrieval hardening](notebooks/01_Knowledge_Foundation/02C_3A_Evidence_Reliability_and_Retrieval_Hardening.ipynb) to distinguish plans from actuals, review partial releases, restore pinned calculation graphs and evaluate 60 questions. See the [reliability guide](docs/evidence-reliability.md).
 
 From the repository root in PowerShell, run `./scripts/initialize-workspace.ps1` and `uv sync --locked`. Verify with `uv run --locked pytest -q`. No API key is needed.
 

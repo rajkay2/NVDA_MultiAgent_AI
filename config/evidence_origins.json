@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "origins": [
+    {
+      "id": "demo-survey",
+      "mode": "DEMO",
+      "family": "fictional-survey",
+      "relationship": "independent",
+      "reviewed": true,
+      "description": "Fictional external survey used only for requested corroboration tests."
+    },
+    {
+      "id": "demo-mirror",
+      "mode": "DEMO",
+      "family": "issuer-filings",
+      "relationship": "republished",
+      "reviewed": true,
+      "description": "Fictional mirror of issuer data, no additional independence."
+    }
+  ]
+}
