@@ -1,0 +1,3 @@
+product,workload,precision,latency_ms,throughput_tokens_s,observed,source
+Example-N,test-inference,FP16,100,120,2025-05-01,https://example.org/N-test
+Example-A,test-inference,FP16,100,110,2025-05-01,https://example.org/A-test

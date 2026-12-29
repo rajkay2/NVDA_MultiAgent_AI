@@ -8,6 +8,9 @@ This project will compare single-agent research with parallel company specialist
 
 ## Start here
 
+1. Run [01 · Data ingestion](notebooks/01_Knowledge_Foundation/01_Data_Ingestion.ipynb) to create the offline snapshot.
+2. Run [01B · Financial and competitive data engineering](notebooks/01_Knowledge_Foundation/01B_Financial_and_Competitive_Data_Engineering.ipynb) to inspect metric coverage, verify fourth-quarter figures and compare procurement evidence. See the [01B guide](docs/engineering.md).
+
 From the repository root in PowerShell, run `./scripts/initialize-workspace.ps1` and `uv sync --locked`. Verify with `uv run --locked pytest -q`. No API key is needed.
 
 The [workspace map](docs/getting_started.md#workspace-map) explains where notebooks, reusable modules, research evidence and evaluation artifacts belong.
