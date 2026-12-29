@@ -13,6 +13,7 @@ This project will compare single-agent research with parallel company specialist
 3. Follow [index preparation](docs/indexing.md) and run [02A · Document processing and vector indexing](notebooks/01_Knowledge_Foundation/02A_Document_Processing_and_Vector_Indexing.ipynb) to build separate local Chroma indexes for fictional examples and public company documents.
 4. Follow the [retrieval guide](docs/retrieval.md) and run [02B · Advanced hybrid retrieval](notebooks/01_Knowledge_Foundation/02B_Advanced_Hybrid_Retrieval.ipynb) to compare seven local retrieval strategies on 20 graded questions.
 5. Run [02B.1 · Retrieval diagnostics](notebooks/01_Knowledge_Foundation/02B_1_Retrieval_Diagnostics.ipynb) with the same caches to compare revised judgments, lexical retrieval, evidence coverage and abstention.
+6. Run [02C.1 · Structured financial retrieval](notebooks/01_Knowledge_Foundation/02C_1_Structured_Financial_Retrieval.ipynb) against the read-only 01B demo archive. The [financial retrieval guide](docs/financial-retrieval.md) covers request routing, comparison modes and withheld results.
 
 From the repository root in PowerShell, run `./scripts/initialize-workspace.ps1` and `uv sync --locked`. Verify with `uv run --locked pytest -q`. No API key is needed.
 
