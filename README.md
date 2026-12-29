@@ -14,6 +14,7 @@ This project will compare single-agent research with parallel company specialist
 4. Follow the [retrieval guide](docs/retrieval.md) and run [02B · Advanced hybrid retrieval](notebooks/01_Knowledge_Foundation/02B_Advanced_Hybrid_Retrieval.ipynb) to compare seven local retrieval strategies on 20 graded questions.
 5. Run [02B.1 · Retrieval diagnostics](notebooks/01_Knowledge_Foundation/02B_1_Retrieval_Diagnostics.ipynb) with the same caches to compare revised judgments, lexical retrieval, evidence coverage and abstention.
 6. Run [02C.1 · Structured financial retrieval](notebooks/01_Knowledge_Foundation/02C_1_Structured_Financial_Retrieval.ipynb) against the read-only 01B demo archive. The [financial retrieval guide](docs/financial-retrieval.md) covers request routing, comparison modes and withheld results.
+7. Run [02C.1A · Financial retrieval validation](notebooks/01_Knowledge_Foundation/02C_1A_Financial_Retrieval_Validation.ipynb) to check scope, source records, reporting periods and release decisions across [25 synthetic cases](evaluation/golden_dataset/financial_02c_1a.json).
 
 From the repository root in PowerShell, run `./scripts/initialize-workspace.ps1` and `uv sync --locked`. Verify with `uv run --locked pytest -q`. No API key is needed.
 

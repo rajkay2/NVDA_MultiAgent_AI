@@ -40,3 +40,29 @@ The freshest build with matching mode and exact cutoff is selected unless the ca
 | AMD MI350 gross margin | Clarify product scope |
 
 Run `uv run --locked pytest -q tests/integration/test_financial_retrieval.py` for isolated fixture checks. The test suite builds its own temporary snapshots.
+
+## 02C.1A · Financial retrieval validation
+
+Run [02C.1A](../notebooks/01_Knowledge_Foundation/02C_1A_Financial_Retrieval_Validation.ipynb) after preparing the same 01B demo snapshot. The notebook runs independently of the 02C.1 kernel. Its [validation layer](../src/nvda_ai/rag/retrieval/validated_financial.py) wraps the original parser and read-only financial queries. The original 02C.1 behavior is preserved for comparison.
+
+Use `interpret(question, cutoff)` followed by `retrieve(root, intent)` from `nvda_ai.rag.retrieval.validated_financial`. For the signed cash-flow convention pass `capex="signed_outflow"` to the interpreter. The default is positive expenditure. A sign mismatch or nonpositive revenue denominator blocks the calculation. A negative operating margin remains valid when sales are positive.
+
+| [Cases](../evaluation/golden_dataset/financial_02c_1a.json) | What the check establishes |
+|---|---|
+| V01–V04 | Product, segment and per-share requests stop before SQL. Unknown qualifiers also require clarification. |
+| V05–V07 | A full fiscal year returns four slots. History keeps missing slots. Prior-year comparisons use the same fiscal quarter. |
+| V08–V11 | The reported annual amount is separate from its quarterly reconciliation. A conflicting amount remains in the audit. |
+| V12–V16 | Preserve each component status, distinguish numerical inputs from verification evidence and name missing TTM quarters. |
+| V17–V19 | Compare aligned ratios and apply strict and diagnostic policies. |
+| V20–V25 | Controlled inputs test denominator signs, losses, signed CapEx, 52/53-week years and differing accounting bases. |
+
+### Reading a claim
+
+- `basis` records whether the figure was reported, derived as a residual, calculated or missing. `status` summarizes validation. Conflict takes precedence over unverified and incomplete inputs. Each component retains its own status, dates, role and source records.
+- `observed` is for inspection. Only `value` is available for release. Standard policy allows a directly reported annual amount with incomplete quarterly reconciliation as **qualified**. This exception does not extend to a conflicting amount or to calculations based on incomplete inputs. Strict requires verification. Diagnostic releases nothing.
+- Use `report.released()` together with the report's cutoff, snapshot version, synthetic flag, gaps and `comparable` field. Retain qualifications. A false comparison flag blocks a joint conclusion even when individual amounts are available. A true flag checks technical compatibility only. Reviewing the economic scope of real disclosures still requires judgment.
+- Cross-company comparisons check component accounting bases, units, scope and actual intervals. Same-quarter prior-year comparisons tolerate one day of duration variation for leap years. A 52/53-week discrepancy requires review.
+
+The notebook writes local files under `evaluation/results/02c_1a/`. `cases.json` compares declared expectations with observed fields. `audit.json` contains the complete inspection trail including withheld amounts. `released.json` contains only releasable rows and report metadata. Keep the audit and case files separate from downstream results.
+
+Run `uv run --locked pytest -q tests/integration/test_validated_financial.py` to reproduce the checks against a temporary demo archive. These cases cover 19 synthetic DuckDB requests and six controlled fixtures. Live financial disclosures and multiple historical snapshot vintages remain outside this evaluation.
