@@ -56,7 +56,7 @@ def mmr(candidates, logits, vectors, weight=0.7, limit=5):
     return chosen
 
 
-def load_index(folder):
+def load_index(folder, *, corpus="public"):
     """Use the persisted Chroma vectors with exact cosine scoring on this small corpus."""
     rows = [
         json.loads(line)
@@ -73,13 +73,17 @@ def load_index(folder):
                 vectors.update(zip(result["ids"], result["embeddings"], strict=True))
     finally:
         client.close()
-    if set(vectors) != {r["id"] for r in rows} or any(
-        r["metadata"]["synthetic"]
-        or r["metadata"]["corpus"] != "public"
-        or r["metadata"]["content_hash"] != digest(r["text"].encode())
-        for r in rows
+    if (
+        corpus not in ("public", "demo", "local")
+        or set(vectors) != {r["id"] for r in rows}
+        or any(
+            r["metadata"]["synthetic"] != (corpus == "demo")
+            or r["metadata"]["corpus"] != corpus
+            or r["metadata"]["content_hash"] != digest(r["text"].encode())
+            for r in rows
+        )
     ):
-        raise ValueError("Public index integrity check failed")
+        raise ValueError("Index integrity check failed")
     return rows, np.stack([vectors[r["id"]] for r in rows]).astype(np.float32)
 
 
