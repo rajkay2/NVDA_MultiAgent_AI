@@ -1,0 +1,58 @@
+{
+  "0000000000-25-000030": {
+    "issuer": "AMD",
+    "sha256": "5d8803787782d8a111664d52bb870cd5fd0bc97edf5cfafa2be60ec3d64e8dc3",
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "scope": "consolidated"
+  },
+  "0000000000-25-000031": {
+    "issuer": "AMD",
+    "sha256": "63a6be3203526109fa76878c562f8da0b9997b554432bd263f4472b589ee6ca2",
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "scope": "consolidated"
+  },
+  "0000000000-25-000040": {
+    "issuer": "ARM",
+    "sha256": "d0db4e926fc2dacf95720e0b7575c06283b7a8fb10cb71a91de54df2125db876",
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "scope": "consolidated"
+  },
+  "0000000000-25-000041": {
+    "issuer": "ARM",
+    "sha256": "1328e9a16c6a089285ec76f55aff134cfc722fa575c63c2730b76e2392db5d30",
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "scope": "consolidated"
+  },
+  "0000000000-25-000020": {
+    "issuer": "GOOGL",
+    "sha256": "9b07ed099d099fdc4e47d5884b40148d3681d075aa5110bb6c19b1b9729a07db",
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "scope": "consolidated"
+  },
+  "0000000000-25-000021": {
+    "issuer": "GOOGL",
+    "sha256": "56d432890b109ae7dda10fc1b69a29d1d88c3385dd7b9e0b1d6d0ea7b12d7a3a",
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "scope": "consolidated"
+  },
+  "0000000000-25-000010": {
+    "issuer": "NVDA",
+    "sha256": "27cd587dbc19206aa523ebf552303d5ecefb9cc49041631c3056506b818a0a7b",
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "scope": "consolidated"
+  },
+  "0000000000-25-000011": {
+    "issuer": "NVDA",
+    "sha256": "e998edb98b8176d5d42e7f1ec9ec22b7fe68c29b023b250349e40bd2039aa834",
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "scope": "consolidated"
+  }
+}

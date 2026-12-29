@@ -27,6 +27,7 @@ class Node(BaseModel):
 
 class Audit(BaseModel):
     report: Report
+    source_records: dict[str, str] = Field(default_factory=dict)
     nodes: dict[str, Node] = Field(default_factory=dict)
     roots: dict[str, str] = Field(default_factory=dict)
     partial: dict[str, list[str]] = Field(default_factory=dict)
@@ -34,7 +35,11 @@ class Audit(BaseModel):
 
     def leaf(self, s):
         key = f"{s.ticker}/{s.accession}/{s.metric}/{s.period_start}/{s.period_end}"
-        self.nodes[key] = Node(operation="source", amount=s.amount, source=s)
+        node = Node(operation="source", amount=s.amount, source=s.model_copy(deep=True))
+        if key in self.nodes and self.nodes[key] != node:
+            raise ValueError("Inconsistent source identity")
+        self.source_records[key] = s.model_dump_json()
+        self.nodes[key] = node
         return key
 
     def calculation(self, key, op, inputs, expected=None):

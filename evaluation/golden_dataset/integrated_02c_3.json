@@ -1,0 +1,598 @@
+[
+  {
+    "id": "E01",
+    "group": "lookup",
+    "question": "NVIDIA FY2024 revenue",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "metric": "revenue",
+        "value": 100,
+        "period": "2024-01-01/2024-12-31",
+        "unit": "USD"
+      }
+    ]
+  },
+  {
+    "id": "E02",
+    "group": "lookup",
+    "question": "AMD Q1 FY2025 R&D",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "AMD",
+        "metric": "research_and_development",
+        "value": 9,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      }
+    ]
+  },
+  {
+    "id": "E03",
+    "group": "lookup",
+    "question": "Google Q1 FY2025 revenue",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "GOOGL",
+        "metric": "revenue",
+        "value": 50,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      }
+    ]
+  },
+  {
+    "id": "E04",
+    "group": "lookup",
+    "question": "Arm Q1 FY2025 revenue",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "ARM",
+        "metric": "revenue",
+        "value": 100,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      }
+    ]
+  },
+  {
+    "id": "E05",
+    "group": "lookup",
+    "question": "NVIDIA Q4 FY2024 revenue",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "metric": "revenue",
+        "value": 32,
+        "period": "2024-10-01/2024-12-31",
+        "unit": "USD"
+      }
+    ]
+  },
+  {
+    "id": "E06",
+    "group": "calculation",
+    "question": "NVIDIA TTM revenue Q1 FY2025",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "metric": "revenue",
+        "value": 105,
+        "period": "2024-04-01/2025-03-31",
+        "unit": "USD"
+      }
+    ]
+  },
+  {
+    "id": "E07",
+    "group": "calculation",
+    "question": "AMD Q1 FY2025 R&D intensity",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "AMD",
+        "metric": "rd_intensity",
+        "value": 12,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "%"
+      }
+    ]
+  },
+  {
+    "id": "E08",
+    "group": "calculation",
+    "question": "NVIDIA Q1 FY2025 revenue percentage change QoQ",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "metric": "revenue_percent_change",
+        "value": -21.875,
+        "period": "2025-01-01/2025-03-31 vs 2024-10-01/2024-12-31",
+        "unit": "%"
+      }
+    ]
+  },
+  {
+    "id": "E09",
+    "group": "calculation",
+    "question": "Google revenue absolute change Q1 FY2025 vs Q1 FY2024",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "GOOGL",
+        "metric": "revenue_absolute_change",
+        "value": 10,
+        "period": "2025-01-01/2025-03-31 vs 2024-01-01/2024-03-31",
+        "unit": "USD"
+      }
+    ]
+  },
+  {
+    "id": "E10",
+    "group": "document",
+    "question": "Which software stack and version accompany AMD Instinct MI350?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "status": "supported",
+    "expected": [],
+    "strategy": "Protected",
+    "grades": {
+      "AMD1": 3,
+      "AMD4": 3,
+      "AMD2": 1
+    },
+    "markers": [
+      [
+        "MI350",
+        "ROCm"
+      ],
+      [
+        "ROCm 7"
+      ]
+    ]
+  },
+  {
+    "id": "E11",
+    "group": "document",
+    "question": "What are the two Google Ironwood chip configurations?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "status": "supported",
+    "expected": [],
+    "strategy": "F",
+    "grades": {
+      "GOOGL2": 3,
+      "GOOGL3": 3
+    },
+    "markers": [
+      [
+        "256 chip",
+        "9,216 chip"
+      ]
+    ]
+  },
+  {
+    "id": "E12",
+    "group": "document",
+    "question": "What memory capacity and HBM bandwidth per chip does Google Ironwood offer?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "status": "supported",
+    "expected": [],
+    "strategy": "Protected",
+    "grades": {
+      "GOOGL7": 3
+    },
+    "markers": [
+      [
+        "192 GB per chip"
+      ],
+      [
+        "7.37 TB/s per chip"
+      ]
+    ]
+  },
+  {
+    "id": "E13",
+    "group": "document",
+    "question": "Compare Arm Neoverse CSS N3 performance per watt with CSS N2 across passages",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "status": "supported",
+    "expected": [],
+    "strategy": "MMR",
+    "grades": {
+      "ARM0": 3,
+      "ARM2": 3
+    },
+    "markers": [
+      [
+        "CSS N3",
+        "20% higher performance-per-watt",
+        "CSS N2"
+      ]
+    ]
+  },
+  {
+    "id": "E14",
+    "group": "mixed",
+    "question": "NVIDIA FY2024 revenue with filing evidence",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "metric": "revenue",
+        "value": 100,
+        "period": "2024-01-01/2024-12-31",
+        "unit": "USD"
+      }
+    ],
+    "links": 1
+  },
+  {
+    "id": "E15",
+    "group": "mixed",
+    "question": "AMD Q1 FY2025 revenue with filings",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "AMD",
+        "metric": "revenue",
+        "value": 75,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      }
+    ],
+    "links": 1
+  },
+  {
+    "id": "E16",
+    "group": "mixed",
+    "question": "Google FY2024 R&D with the filing",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "GOOGL",
+        "metric": "research_and_development",
+        "value": 24,
+        "period": "2024-01-01/2024-12-31",
+        "unit": "USD"
+      }
+    ],
+    "links": 1
+  },
+  {
+    "id": "E17",
+    "group": "mixed",
+    "question": "Arm Q1 FY2025 R&D intensity with filing support",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "ARM",
+        "metric": "rd_intensity",
+        "value": 12,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "%"
+      }
+    ],
+    "links": 2
+  },
+  {
+    "id": "E18",
+    "group": "mixed",
+    "question": "Compare NVIDIA and AMD Q1 FY2025 R&D intensity with filings",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "metric": "rd_intensity",
+        "value": 12,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "%"
+      },
+      {
+        "issuer": "AMD",
+        "metric": "rd_intensity",
+        "value": 12,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "%"
+      }
+    ],
+    "links": 4
+  },
+  {
+    "id": "E19",
+    "group": "mixed",
+    "question": "Google Q1 FY2025 revenue and R&D with filings published in 2025",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "GOOGL",
+        "metric": "revenue",
+        "value": 50,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      },
+      {
+        "issuer": "GOOGL",
+        "metric": "research_and_development",
+        "value": 6,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      }
+    ],
+    "links": 2
+  },
+  {
+    "id": "E20",
+    "group": "comparison",
+    "question": "Compare NVIDIA and Google Q1 FY2025 revenue percentage change YoY",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "metric": "revenue_percent_change",
+        "value": 25,
+        "period": "2025-01-01/2025-03-31 vs 2024-01-01/2024-03-31",
+        "unit": "%"
+      },
+      {
+        "issuer": "GOOGL",
+        "metric": "revenue_percent_change",
+        "value": 25,
+        "period": "2025-01-01/2025-03-31 vs 2024-01-01/2024-03-31",
+        "unit": "%"
+      }
+    ]
+  },
+  {
+    "id": "E21",
+    "group": "comparison",
+    "question": "Compare NVIDIA and Google revenue absolute change Q1 FY2025 vs Q4 FY2024",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "metric": "revenue_absolute_change",
+        "value": -7,
+        "period": "2025-01-01/2025-03-31 vs 2024-10-01/2024-12-31",
+        "unit": "USD"
+      },
+      {
+        "issuer": "GOOGL",
+        "metric": "revenue_absolute_change",
+        "value": -14,
+        "period": "2025-01-01/2025-03-31 vs 2024-10-01/2024-12-31",
+        "unit": "USD"
+      }
+    ]
+  },
+  {
+    "id": "E22",
+    "group": "comparison",
+    "question": "Compare AMD and Arm Q1 FY2025 revenue",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "AMD",
+        "metric": "revenue",
+        "value": 75,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      },
+      {
+        "issuer": "ARM",
+        "metric": "revenue",
+        "value": 100,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      }
+    ]
+  },
+  {
+    "id": "E23",
+    "group": "commercial",
+    "question": "Which GPU models comprise the AMD Instinct MI350 Series?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "status": "supported",
+    "expected": [],
+    "strategy": "BM25-clean",
+    "grades": {
+      "AMD2": 3
+    },
+    "markers": [
+      [
+        "MI350X",
+        "MI355X"
+      ]
+    ]
+  },
+  {
+    "id": "E24",
+    "group": "commercial",
+    "question": "How many Blackwell GPUs and Grace CPUs are in NVIDIA GB200 NVL72?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "status": "supported",
+    "expected": [],
+    "strategy": "Protected",
+    "grades": {
+      "NVDA11": 3
+    },
+    "markers": [
+      [
+        "72 Blackwell GPUs"
+      ],
+      [
+        "36 Grace CPUs"
+      ]
+    ]
+  },
+  {
+    "id": "E25",
+    "group": "commercial",
+    "question": "What pricing assumptions did AMD use for MI355X performance per dollar versus B200?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "status": "supported",
+    "expected": [],
+    "strategy": "Protected",
+    "grades": {
+      "AMD20": 3
+    },
+    "markers": [
+      [
+        "current pricing",
+        "B200",
+        "Coreweave"
+      ],
+      [
+        "expected",
+        "MI355X",
+        "cloud instance pricing"
+      ]
+    ]
+  },
+  {
+    "id": "E26",
+    "group": "commercial",
+    "question": "What initial MI450 deployment volume and start quarter did Oracle OCI announce for 2026?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "status": "supported",
+    "expected": [],
+    "strategy": "Protected",
+    "grades": {
+      "OCI0": 3
+    },
+    "markers": [
+      [
+        "initial deployment",
+        "50,000 GPUs"
+      ],
+      [
+        "starting in calendar Q3 2026",
+        "expanding in 2027"
+      ]
+    ]
+  },
+  {
+    "id": "E27",
+    "group": "negative",
+    "question": "AMD FY2024 revenue with filings",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "conflict",
+    "expected": []
+  },
+  {
+    "id": "E28",
+    "group": "negative",
+    "question": "Arm TTM revenue Q1 FY2025",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "status": "insufficient",
+    "expected": []
+  },
+  {
+    "id": "E29",
+    "group": "negative",
+    "question": "What exact MI450 discount did Oracle OCI receive?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "status": "insufficient",
+    "expected": [],
+    "strategy": "F"
+  },
+  {
+    "id": "E30",
+    "group": "negative",
+    "question": "What initial MI450 deployment volume and start quarter did Oracle OCI announce for 2026?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-06-01",
+    "route": "documents",
+    "status": "insufficient",
+    "expected": [],
+    "strategy": "Protected"
+  }
+]
