@@ -1,0 +1,35 @@
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local research data, indexes and execution history
+/data/raw/
+/data/processed/
+/knowledge_base/
+/cache/
+/logs/
+*.sqlite*
+*.db
+*.log
+
+# Local workspace settings
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
