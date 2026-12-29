@@ -125,7 +125,7 @@ h11==0.16.0
     #   httpcore
     #   httpcore2
     #   uvicorn
-hf-xet==1.8.2 ; platform_machine == 'AMD64' or platform_machine == 'ARM64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'
+hf-xet==1.8.2 ; platform_machine == 'AMD64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'
     # via huggingface-hub
 httpcore==1.0.9
     # via httpx
@@ -136,6 +136,7 @@ httptools==0.9.0
 httpx==0.29.0
     # via
     #   chromadb
+    #   huggingface-hub
     #   langchain-core
     #   langgraph-sdk
     #   mcp
@@ -145,12 +146,11 @@ httpx-sse==0.4.3
     # via mcp
 httpx2==2.18.4
     # via
-    #   huggingface-hub
     #   jupyterlab
     #   langsmith
 httpx2-jsfetch==1.0 ; sys_platform == 'emscripten'
     # via httpx2
-huggingface-hub==2.8.0
+huggingface-hub==1.33.0
     # via tokenizers
 idna==3.22
     # via
@@ -554,8 +554,10 @@ terminado==0.19.0
     #   jupyter-server-terminals
 tiktoken==0.14.0
     # via langchain-openai
-tokenizers==1.0.1
-    # via chromadb
+tokenizers==0.22.2
+    # via
+    #   chromadb
+    #   nvda-multiagent-ai
 tornado==6.6.2
     # via
     #   ipykernel

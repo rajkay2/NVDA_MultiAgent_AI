@@ -5,7 +5,7 @@ Use PowerShell and uv from the project root. The project selects Python 3.12 and
 ## First checkout
 
 ```powershell
-git clone --branch feature/data-ingestion https://github.com/rajkay2/NVDA_MultiAgent_AI.git
+git clone --branch feature/advanced-rag https://github.com/rajkay2/NVDA_MultiAgent_AI.git
 Set-Location NVDA_MultiAgent_AI
 ./scripts/initialize-workspace.ps1
 uv sync --locked
