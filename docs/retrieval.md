@@ -36,3 +36,22 @@ Run all cells in order. Once prepared, the experiment runs offline. If a publish
 - Four questions lack direct evidence. Inspect their retrieved passages separately. They are excluded from quality averages, and the benchmark does not test automatic abstention.
 - Maximal marginal relevance (MMR) runs only for questions manually flagged for diversity. Timings sum shared stages across all 20 questions. Execution order and warm caches can affect comparisons.
 - Inspect `evaluation/results/02b/rankings.csv` for each top five and its grades. Join passage IDs to `citations.csv` for source details. Aggregate metrics appear in `scorecard.csv`. The CSV files stay local.
+
+## 02B.1 · Retrieval diagnostics
+
+Run [02B.1](../notebooks/01_Knowledge_Foundation/02B_1_Retrieval_Diagnostics.ipynb) with the same public snapshot and cached models. The [review overlay](../evaluation/golden_dataset/retrieval_02b_1.json) records changes to six questions, adds a separate AMD release question and defines five compound queries. The original 02B files stay unchanged. The revised benchmark contains 17 answerable and four unsupported individual questions. Only Q09 changed wording among the original 20. Compare methods within 02B.1 because grades and denominators changed.
+
+| Path | Direct MRR@5 | NDCG@5 | Complete pairs | False abstentions |
+|---|---:|---:|---:|---:|
+| BM25 | .894 | .745 | 5/5 | 1 |
+| BM25-clean | .931 | .791 | 5/5 | 0 |
+| F | .971 | .854 | 4/5 | 1 |
+| F-clean | .971 | .849 | 4/5 | 1 |
+| Weighted | .971 | .846 | 4/5 | 1 |
+| Protected | .971 | .845 | 5/5 | 1 |
+
+F retained the highest single-question NDCG. Protecting the top three filtered BM25 results recovered the missing AMD version in the two-part question. This experiment uses fixed weights and a fixed number of reserved slots. It does not change the default retriever.
+
+Each path rejected all four undisclosed financial requests. The lexical screen also flagged Q19 on five paths despite retrieving evidence about tenant sharing. Its thresholds are exploratory and the corpus lacks positive transaction examples. Use the flags for review only.
+
+Inspect `evaluation/results/02b_1/rankings.csv` for grades, screening decisions and reasons, `coverage.csv` for missing facets and `scorecard.csv` for aggregate metrics. These outputs remain local.
