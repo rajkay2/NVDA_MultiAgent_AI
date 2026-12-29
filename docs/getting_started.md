@@ -1,11 +1,11 @@
-# Phase 0 development guide
+# Development guide
 
 Use PowerShell and uv from the project root. The project selects Python 3.12 and installs the editable package and developer tools in `.venv`. No global Python packages or user-wide Jupyter kernels are needed.
 
 ## First checkout
 
 ```powershell
-git clone --branch feature/project-setup https://github.com/rajkay2/NVDA_MultiAgent_AI.git
+git clone --branch feature/data-ingestion https://github.com/rajkay2/NVDA_MultiAgent_AI.git
 Set-Location NVDA_MultiAgent_AI
 ./scripts/initialize-workspace.ps1
 uv sync --locked
@@ -21,7 +21,7 @@ Skip cloning and changing directories when already in Project3. The initializati
 uv run --locked jupyter lab
 ```
 
-Choose the local Python 3 kernel. In VS Code, select `.venv\Scripts\python.exe` as the interpreter and notebook kernel. The Phase 1 notebooks will go in `notebooks/01_Knowledge_Foundation`. No research notebook or live workflow ships in Phase 0.
+Choose the local Python 3 kernel. In VS Code, select `.venv\Scripts\python.exe` as the interpreter and notebook kernel. Start with [Notebook 01](../notebooks/01_Knowledge_Foundation/01_Data_Ingestion.ipynb) and the [offline ingestion guide](ingestion.md).
 
 ## Workspace map
 

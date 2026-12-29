@@ -1,0 +1,21 @@
+annual_years: 5
+detail_years: 3
+companies:
+  NVDA: {name: NVIDIA, cik: "0001045810", annual: 10-K, interim: 10-Q}
+  GOOGL: {name: Alphabet, cik: "0001652044", annual: 10-K, interim: 10-Q}
+  AMD: {name: AMD, cik: "0000002488", annual: 10-K, interim: 10-Q}
+  ARM: {name: Arm Holdings, cik: "0001973239", annual: 20-F, interim: 6-K}
+pricing:
+  AWS: https://aws.amazon.com/ec2/capacityblocks/pricing/
+  AZURE: https://prices.azure.com/api/retail/prices
+  GCP: https://cloud.google.com/tpu/pricing
+  OCI: https://www.oracle.com/cloud/price-list/
+metrics:
+  revenue: [RevenueFromContractWithCustomerExcludingAssessedTax, Revenues, SalesRevenueNet]
+  research_and_development: [ResearchAndDevelopmentExpense]
+  gross_profit: [GrossProfit]
+  operating_income: [OperatingIncomeLoss]
+  operating_cash_flow: [NetCashProvidedByUsedInOperatingActivities]
+  capex: [PaymentsToAcquirePropertyPlantAndEquipment]
+  inventory: [InventoryNet]
+  net_income: [NetIncomeLoss]

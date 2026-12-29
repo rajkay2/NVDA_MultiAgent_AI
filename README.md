@@ -4,7 +4,7 @@ How competitive would Google, AMD and Arm-based systems need to be on product ca
 
 This project will compare single-agent research with parallel company specialists and a full competitive simulation. An OCI procurement example illustrates how migration costs, supply limits and an NVIDIA counteroffer can change the buyer’s decision.
 
-**Status** — Phase 0. The [development environment](docs/getting_started.md) and directory structure are ready. The [project design](docs/Project3-Design.md) covers the research questions, LangGraph workflow, MCP tools, optional A2A integration, cost controls and evaluation plan. Numerical examples are hypothetical.
+**Status** — Phase 1. [Notebook 01 · Data ingestion](notebooks/01_Knowledge_Foundation/01_Data_Ingestion.ipynb) runs offline with synthetic fixtures. See the [ingestion guide](docs/ingestion.md), [environment setup](docs/getting_started.md) and [project design](docs/Project3-Design.md). No investment conclusions can be drawn from the example data.
 
 ## Start here
 
