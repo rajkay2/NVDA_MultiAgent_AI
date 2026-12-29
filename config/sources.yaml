@@ -1,5 +1,13 @@
 annual_years: 5
 detail_years: 3
+# USD tolerance = max(absolute_usd, relative * abs(annual value)).
+# Leave exact matching on until a source's rounding precision is known.
+reconciliation:
+  absolute_usd: 0
+  relative: 0
+  additive: [revenue, research_and_development, gross_profit, operating_income, operating_cash_flow, capex, net_income]
+  # Explicit overrides only. Unlisted configured tags keep separate bases.
+  compatible_tags: {}
 companies:
   NVDA: {name: NVIDIA, cik: "0001045810", annual: 10-K, interim: 10-Q}
   GOOGL: {name: Alphabet, cik: "0001652044", annual: 10-K, interim: 10-Q}

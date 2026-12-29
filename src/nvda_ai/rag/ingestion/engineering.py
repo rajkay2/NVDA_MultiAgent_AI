@@ -6,6 +6,8 @@ from pathlib import Path
 import duckdb
 import yaml
 
+from . import fiscal
+
 SCHEMAS = {
     "products": (
         "ticker VARCHAR, product VARCHAR PRIMARY KEY, product_type VARCHAR, available DATE, source VARCHAR",
@@ -43,6 +45,8 @@ def build(root: Path, *, demo=True) -> Path:
         source,
         registry,
         sql,
+        Path(fiscal.__file__),
+        folder / "fiscal_calendar.csv",
         Path(__file__),
         *(folder / f"{k}.csv" for k in SCHEMAS),
         *([folder / "quarters.csv"] if demo else []),
@@ -102,6 +106,7 @@ def build(root: Path, *, demo=True) -> Path:
                     f"SELECT count(*) FROM {name} WHERE source IS NULL OR product IS NULL"
                 ).fetchone()[0]:
                     raise ValueError(f"Missing provenance in {name}")
+        fiscal.configure(db, config, folder, cutoff)
         db.execute(sql.read_text(encoding="utf-8"))
         db.execute(
             "CREATE TABLE ingestion_history AS SELECT ? AS version, *, current_timestamp AS built_at FROM snapshot",
