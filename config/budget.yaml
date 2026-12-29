@@ -1,0 +1,9 @@
+# Proposed limits for the future orchestrator. Phase 0 makes no model calls.
+paid_runs_enabled: false
+max_request_usd: 0
+max_benchmark_usd: 0
+standard:
+  max_model_calls: 16
+  specialist_timeout_seconds: 120
+  max_simulation_rounds: 1
+  max_revisions: 1

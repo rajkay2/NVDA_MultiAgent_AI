@@ -21,6 +21,12 @@ dist/
 # Local research data, indexes and execution history
 /data/raw/
 /data/processed/
+/data/metadata/
+/evaluation/results/
+/reports/
+.ipython/
+.jupyter/
+.coverage
 /knowledge_base/
 /cache/
 /logs/
