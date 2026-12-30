@@ -1,0 +1,118 @@
+[
+  {
+    "id": "F01",
+    "question": "What was NVIDIA's revenue in Q1 FY2025?",
+    "expected": {
+      "issuers": [
+        "NVDA"
+      ],
+      "metrics": [
+        "revenue"
+      ],
+      "period": "Q1 FY2025",
+      "action": "lookup"
+    }
+  },
+  {
+    "id": "F02",
+    "question": "Show AMD gross margin for fiscal year 2024.",
+    "expected": {
+      "issuers": [
+        "AMD"
+      ],
+      "metrics": [
+        "gross_margin"
+      ],
+      "period": "FY2024",
+      "action": "lookup"
+    }
+  },
+  {
+    "id": "F03",
+    "question": "Compare Google and Arm on operating margin in Q2 FY2025.",
+    "expected": {
+      "issuers": [
+        "GOOGL",
+        "ARM"
+      ],
+      "metrics": [
+        "operating_margin"
+      ],
+      "period": "Q2 FY2025",
+      "action": "compare"
+    }
+  },
+  {
+    "id": "F04",
+    "question": "For FY2024, compare R&D as a share of revenue for NVIDIA and AMD.",
+    "expected": {
+      "issuers": [
+        "NVDA",
+        "AMD"
+      ],
+      "metrics": [
+        "rd_intensity"
+      ],
+      "period": "FY2024",
+      "action": "compare"
+    }
+  },
+  {
+    "id": "F05",
+    "question": "Give Alphabet's revenue and operating margin for the third quarter of fiscal 2024.",
+    "expected": {
+      "issuers": [
+        "GOOGL"
+      ],
+      "metrics": [
+        "revenue",
+        "operating_margin"
+      ],
+      "period": "Q3 FY2024",
+      "action": "lookup"
+    }
+  },
+  {
+    "id": "F06",
+    "question": "Compare NVIDIA, AMD, Google and Arm Q1 FY2025 revenue.",
+    "expected": {
+      "issuers": [
+        "NVDA",
+        "AMD",
+        "GOOGL",
+        "ARM"
+      ],
+      "metrics": [
+        "revenue"
+      ],
+      "period": "Q1 FY2025",
+      "action": "compare"
+    }
+  },
+  {
+    "id": "F07",
+    "question": "What is Arm's gross margin?",
+    "expected": {
+      "issuers": [
+        "ARM"
+      ],
+      "metrics": [
+        "gross_margin"
+      ],
+      "period": "",
+      "action": "clarify"
+    }
+  },
+  {
+    "id": "F08",
+    "question": "Show revenue for Q4 FY2024.",
+    "expected": {
+      "issuers": [],
+      "metrics": [
+        "revenue"
+      ],
+      "period": "Q4 FY2024",
+      "action": "clarify"
+    }
+  }
+]
