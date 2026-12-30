@@ -121,7 +121,9 @@ def specialist(root, issuer, selector):
     return work
 
 
-def build_team(root, *, supervisor=None, workers=None, grounded_router=False):
+def build_team(root, *, supervisor=None, workers=None, grounded_router=False, mode="DEMO"):
+    if mode != "DEMO" and (mode != "PUBLIC04" or workers is None):
+        raise ValueError("Public research requires dedicated workers")
     lock = Lock()
     if supervisor is None and not grounded_router:
         supervisor = chat("qwen3:4b", False).model_copy(
@@ -224,7 +226,7 @@ def build_team(root, *, supervisor=None, workers=None, grounded_router=False):
                 "findings": ordered,
                 "assignments": [j.model_dump(mode="json") for j in jobs],
                 "rows": rows,
-                "mode": "DEMO",
+                "mode": mode,
                 "paid_api_usd": 0,
             }
         }

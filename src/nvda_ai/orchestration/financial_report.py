@@ -157,11 +157,11 @@ def replay(root, job):
     return {"rows": rows, "status": status}, notes
 
 
-def validate(root, state):
+def validate(root, state, *, public_replay=None):
     jobs, reason = authorized(state["question"], state["cutoff"])
     package = state["package"]
     expected = steps(jobs)
-    if package["mode"] != "DEMO" or state["plan"] != expected:
+    if package["mode"] != ("PUBLIC04" if public_replay else "DEMO") or state["plan"] != expected:
         raise ValueError("Unexpected plan or dataset")
     assignments = [job.model_dump(mode="json") for job in jobs.values()]
     if sorted(package["assignments"], key=lambda a: a["issuer"]) != sorted(
@@ -174,7 +174,7 @@ def validate(root, state):
         if report["status"] == "failed" and not report["rows"]:
             verified[name] = {"report": {"status": "failed", "rows": []}}
             continue
-        fresh, limitations = replay(root, job)
+        fresh, limitations = public_replay(job) if public_replay else replay(root, job)
         if fresh["rows"] != report["rows"] or fresh["status"] != report["status"]:
             raise ValueError("Evidence differs from local replay")
         verified[name] = {"report": fresh}
@@ -214,7 +214,10 @@ def validate(root, state):
 
 def render(state):
     review = state["review"]
-    lines = [f"Fictional DEMO | As of {state['cutoff']} | {review['status']}"]
+    label = (
+        "Public filing extracts" if state["package"].get("mode") == "PUBLIC04" else "Fictional DEMO"
+    )
+    lines = [f"{label} | As of {state['cutoff']} | {review['status']}"]
     if review["status"] in {"blocked", "clarify"}:
         return "\n".join([*lines, review["reason"]])
     draft = state["draft"]
@@ -233,7 +236,8 @@ def render(state):
     lines.extend(draft["gaps"] + review["notes"])
     for ref, r in claims.items():
         for c in r["citations"]:
-            lines.append(f"[{ref}] {c['accession']} filed {c['filed']} · {c['source_url']}")
+            stamp = f"filed {c['filed']}" if "filed" in c else f"period ended {c['period_end']}"
+            lines.append(f"[{ref}] {c['accession']} {stamp} · {c['source_url']}")
     return "\n".join(lines)
 
 

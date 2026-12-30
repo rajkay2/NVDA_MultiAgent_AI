@@ -1,0 +1,5 @@
+issuer,cash,liquid_investments,current_debt,long_debt,inventory,url
+NVDA,10605,51951,999,7469,21403,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R5.htm
+AMD,5539,5013,874,2348,7920,https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/R5.htm
+GOOGL,30708,96135,,46547,,https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm
+ARM,2751,850,,,,https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm

@@ -13,7 +13,7 @@ uv run --locked pytest -q
 uv run --locked ruff check src tests
 ```
 
-Skip cloning and changing directories when already in Project3. The initialization script reads [the directory manifest](../config/directories.txt) and creates missing folders without replacing existing files. Run it again after changes to the layout. On systems without PowerShell, create each relative path in the manifest under the repository root.
+Skip cloning and changing directories when already in the MAMR repository root. The initialization script reads [the directory manifest](../config/directories.txt) and creates missing folders without replacing existing files. Run it again after changes to the layout. On systems without PowerShell, create each relative path in the manifest under the repository root.
 
 ## Start a notebook session
 

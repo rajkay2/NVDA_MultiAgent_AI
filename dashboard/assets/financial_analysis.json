@@ -1,0 +1,955 @@
+{
+  "as_of": "2026-06-01",
+  "snapshot": "6d509a387fe4a43d3eea5de1a2ff32b6c029eda2716b3f68b737361686c857e0",
+  "results": {
+    "growth": {
+      "question": "Which company sustained the fastest five-year revenue growth?",
+      "status": "qualified",
+      "answer": "Five-year revenue CAGR, highest first \u2014 NVDA 66.90%, AMD 28.82%, ARM 19.40%, GOOGL 17.15%.",
+      "sources": [
+        [
+          "NVDA",
+          "annual",
+          "2026-01-25",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+        ],
+        [
+          "NVDA",
+          "anchor",
+          "2021",
+          "2023-02-24",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm"
+        ],
+        [
+          "AMD",
+          "annual",
+          "2025-12-27",
+          "2026-02-04",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+        ],
+        [
+          "AMD",
+          "anchor",
+          "2020",
+          "2023-02-27",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm"
+        ],
+        [
+          "GOOGL",
+          "annual",
+          "2025-12-31",
+          "2026-02-05",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+        ],
+        [
+          "GOOGL",
+          "anchor",
+          "2020",
+          "2023-02-03",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+        ],
+        [
+          "ARM",
+          "annual",
+          "2026-03-31",
+          "2026-05-26",
+          "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm"
+        ],
+        [
+          "ARM",
+          "anchor",
+          "2021",
+          "2023-08-21",
+          "https://www.sec.gov/Archives/edgar/data/1973239/000119312523216983/d393891df1.htm"
+        ]
+      ]
+    },
+    "margin": {
+      "question": "How much does NVIDIA's operating margin exceed AMD's?",
+      "status": "qualified",
+      "answer": "NVIDIA minus AMD was +49.72 percentage points in their latest fiscal years and +52.37 points over nearby trailing periods. The trailing periods end on different dates.",
+      "sources": [
+        [
+          "NVDA",
+          "annual",
+          "2026-01-25",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+        ],
+        [
+          "NVDA",
+          "trailing",
+          "2025-07-27",
+          "2025-08-27",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm"
+        ],
+        [
+          "NVDA",
+          "trailing",
+          "2025-10-26",
+          "2025-11-19",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm"
+        ],
+        [
+          "NVDA",
+          "trailing",
+          "2026-04-26",
+          "2026-05-20",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
+        ],
+        [
+          "NVDA",
+          "trailing",
+          "2026-01-25",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm"
+        ],
+        [
+          "AMD",
+          "annual",
+          "2025-12-27",
+          "2026-02-04",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+        ],
+        [
+          "AMD",
+          "trailing",
+          "2025-06-28",
+          "2025-08-06",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm"
+        ],
+        [
+          "AMD",
+          "trailing",
+          "2025-09-27",
+          "2025-11-05",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm"
+        ],
+        [
+          "AMD",
+          "trailing",
+          "2026-03-28",
+          "2026-05-06",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm"
+        ],
+        [
+          "AMD",
+          "trailing",
+          "2025-12-27",
+          "2026-02-03",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/q42025991.htm"
+        ]
+      ]
+    },
+    "innovation": {
+      "question": "Who reinvests the largest share of sales in R&D?",
+      "status": "qualified",
+      "answer": "R&D intensity \u2014 ARM 56.42%, AMD 23.36%, GOOGL 15.16%, NVDA 8.57%. GOOGL led absolute spending at $61.09B.",
+      "sources": [
+        [
+          "NVDA",
+          "annual",
+          "2026-01-25",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+        ],
+        [
+          "AMD",
+          "annual",
+          "2025-12-27",
+          "2026-02-04",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+        ],
+        [
+          "GOOGL",
+          "annual",
+          "2025-12-31",
+          "2026-02-05",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+        ],
+        [
+          "ARM",
+          "annual",
+          "2026-03-31",
+          "2026-05-26",
+          "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm"
+        ]
+      ]
+    },
+    "cloud": {
+      "question": "Is Alphabet capital spending growing faster than Cloud revenue?",
+      "status": "qualified",
+      "answer": "Alphabet purchases grew 74.07% against 35.80% Cloud growth (+38.27 points). Corporate spending cannot isolate TPU investment.",
+      "sources": [
+        [
+          "GOOGL",
+          "annual",
+          "2025-12-31",
+          "2026-02-05",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+        ],
+        [
+          "GOOGL",
+          "prior",
+          "2024-12-31",
+          "2026-02-05",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+        ]
+      ]
+    },
+    "datacenter": {
+      "question": "Is AMD closing the Data Center revenue gap with NVIDIA?",
+      "status": "qualified",
+      "answer": "Reported Data Center revenue gap changed by $+74.50B. NVIDIA grew 68.19% and AMD 32.24%. The platform and segment differ in scope. This does not measure GPU share.",
+      "sources": [
+        [
+          "NVDA",
+          "annual",
+          "2026-01-25",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+        ],
+        [
+          "NVDA",
+          "prior",
+          "2025-01-26",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+        ],
+        [
+          "AMD",
+          "annual",
+          "2025-12-27",
+          "2026-02-04",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+        ],
+        [
+          "AMD",
+          "prior",
+          "2024-12-28",
+          "2026-02-04",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+        ]
+      ]
+    },
+    "royalties": {
+      "question": "How scalable is Arm's licensing and royalty business?",
+      "status": "qualified",
+      "answer": "Royalties grew 20.53% and license and other revenue 25.45%. Operating margin changed -2.45 points. One year cannot establish durable operating leverage.",
+      "sources": [
+        [
+          "ARM",
+          "annual",
+          "2026-03-31",
+          "2026-05-26",
+          "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm"
+        ],
+        [
+          "ARM",
+          "prior",
+          "2025-03-31",
+          "2026-05-26",
+          "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm"
+        ]
+      ]
+    },
+    "cash": {
+      "question": "Who generates the highest free cash flow margin?",
+      "status": "qualified",
+      "answer": "FCF margin proxy \u2014 NVDA 44.77%, ARM 19.90%, GOOGL 18.19%, AMD 15.93%. NVIDIA purchases include intangibles. AMD uses continuing operating cash flow.",
+      "sources": [
+        [
+          "NVDA",
+          "annual",
+          "2026-01-25",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+        ],
+        [
+          "AMD",
+          "annual",
+          "2025-12-27",
+          "2026-02-04",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+        ],
+        [
+          "GOOGL",
+          "annual",
+          "2025-12-31",
+          "2026-02-05",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+        ],
+        [
+          "ARM",
+          "annual",
+          "2026-03-31",
+          "2026-05-26",
+          "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm"
+        ]
+      ]
+    },
+    "pricing": {
+      "question": "How much flexibility does NVIDIA have to respond to price pressure?",
+      "status": "partial",
+      "answer": "NVIDIA had $96.68B annual FCF proxy, $54.09B net cash and 64.02% trailing operating margin. A sustainable discount requires product costs, prices and elasticity.",
+      "sources": [
+        [
+          "NVDA",
+          "annual",
+          "2026-01-25",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+        ],
+        [
+          "NVDA",
+          "liquidity",
+          "None",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R5.htm"
+        ],
+        [
+          "NVDA",
+          "trailing",
+          "2025-07-27",
+          "2025-08-27",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm"
+        ],
+        [
+          "NVDA",
+          "trailing",
+          "2025-10-26",
+          "2025-11-19",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm"
+        ],
+        [
+          "NVDA",
+          "trailing",
+          "2026-04-26",
+          "2026-05-20",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
+        ],
+        [
+          "NVDA",
+          "trailing",
+          "2026-01-25",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm"
+        ]
+      ]
+    },
+    "threat": {
+      "question": "Which competitor poses the strongest financially supported threat to NVIDIA?",
+      "status": "partial",
+      "answer": "AMD MI350 competes directly with NVIDIA Blackwell. AMD Data Center grew 32.2%. Alphabet Ironwood provides an internal alternative alongside $91.4B of company-wide purchases. Arm Neoverse enables custom designs. Supplemental cash margin (%) - NVDA 44.77%, ARM 19.90%, GOOGL 18.19%, AMD 15.93%. These disclosures cannot rank displacement risk.",
+      "sources": [
+        [
+          "NVDA",
+          "annual",
+          "2026-01-25",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+        ],
+        [
+          "NVDA",
+          "prior",
+          "2025-01-26",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+        ],
+        [
+          "NVDA",
+          "product",
+          "2024-03-18",
+          "2024-03-18",
+          "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing"
+        ],
+        [
+          "AMD",
+          "annual",
+          "2025-12-27",
+          "2026-02-04",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+        ],
+        [
+          "AMD",
+          "prior",
+          "2024-12-28",
+          "2026-02-04",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+        ],
+        [
+          "AMD",
+          "product",
+          "2025-06-12",
+          "2025-06-12",
+          "https://ir.amd.com/news-events/press-releases/detail/1255/amd-unveils-vision-for-an-open-ai-ecosystem-detailing-new-silicon-software-and-systems-at-advancing-ai-2025"
+        ],
+        [
+          "GOOGL",
+          "annual",
+          "2025-12-31",
+          "2026-02-05",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+        ],
+        [
+          "GOOGL",
+          "prior",
+          "2024-12-31",
+          "2026-02-05",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+        ],
+        [
+          "GOOGL",
+          "product",
+          "2025-04-23",
+          "2025-04-23",
+          "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/"
+        ],
+        [
+          "ARM",
+          "annual",
+          "2026-03-31",
+          "2026-05-26",
+          "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm"
+        ],
+        [
+          "ARM",
+          "prior",
+          "2025-03-31",
+          "2026-05-26",
+          "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm"
+        ],
+        [
+          "ARM",
+          "product",
+          "2025-10-20",
+          "2025-10-20",
+          "https://newsroom.arm.com/news/enabling-ai-infrastructure-on-arm"
+        ]
+      ],
+      "cross_check": "cash_margin"
+    },
+    "gaps": {
+      "question": "Which competitive conclusions remain unsupported by the evidence?",
+      "status": "insufficient",
+      "answer": "Unavailable across the four financial extracts and unverified by product announcements \u2014 accelerator units, realized prices, switching costs, tpu unit cost, workload performance, accelerator market share. Missing disclosures are not zero.",
+      "sources": [
+        [
+          "NVDA",
+          "annual",
+          "2026-01-25",
+          "2026-02-25",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+        ],
+        [
+          "NVDA",
+          "product",
+          "2024-03-18",
+          "2024-03-18",
+          "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing"
+        ],
+        [
+          "AMD",
+          "annual",
+          "2025-12-27",
+          "2026-02-04",
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+        ],
+        [
+          "AMD",
+          "product",
+          "2025-06-12",
+          "2025-06-12",
+          "https://ir.amd.com/news-events/press-releases/detail/1255/amd-unveils-vision-for-an-open-ai-ecosystem-detailing-new-silicon-software-and-systems-at-advancing-ai-2025"
+        ],
+        [
+          "GOOGL",
+          "annual",
+          "2025-12-31",
+          "2026-02-05",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+        ],
+        [
+          "GOOGL",
+          "product",
+          "2025-04-23",
+          "2025-04-23",
+          "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/"
+        ],
+        [
+          "ARM",
+          "annual",
+          "2026-03-31",
+          "2026-05-26",
+          "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm"
+        ],
+        [
+          "ARM",
+          "product",
+          "2025-10-20",
+          "2025-10-20",
+          "https://newsroom.arm.com/news/enabling-ai-infrastructure-on-arm"
+        ]
+      ]
+    }
+  },
+  "evidence": {
+    "NVDA": {
+      "anchor": {
+        "issuer": "NVDA",
+        "fy": 2021,
+        "revenue": 16675,
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm",
+        "source_date": "2023-02-24",
+        "source_type": "10-K"
+      },
+      "annual": {
+        "issuer": "NVDA",
+        "period_end": "2026-01-25",
+        "fy": 2026,
+        "revenue": 215938,
+        "gross_profit": 153463,
+        "research_and_development": 18497,
+        "operating_income": 130387,
+        "net_income": 120067,
+        "operating_cash_flow": 102718,
+        "capex": 6042,
+        "free_cash_flow": 96676,
+        "segment": 193737,
+        "royalties": null,
+        "licensing": null,
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+        "gross_margin": 71.06808435754708,
+        "operating_margin": 60.38168363141272,
+        "net_margin": 55.60253406070261,
+        "rd_intensity": 8.56588465207606,
+        "capex_pct": 2.7980253591308615,
+        "fcf_pct": 44.770258129648326,
+        "conversion": 0.855505675997568,
+        "growth": 65.47353579009479,
+        "rd_growth": 43.23215115378658,
+        "capex_growth": 86.71199011124845,
+        "segment_growth": 68.19491952146963,
+        "incremental_margin": 57.27226975339708,
+        "cagr3": 100.04509499443964,
+        "cagr4": 68.30139148028267,
+        "source_date": "2026-02-25",
+        "source_type": "10-K"
+      },
+      "liquidity": {
+        "issuer": "NVDA",
+        "cash": 10605,
+        "liquid_investments": 51951,
+        "current_debt": 999,
+        "long_debt": 7469,
+        "inventory": 21403,
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R5.htm",
+        "net_cash": 54088,
+        "source_date": "2026-02-25",
+        "source_type": "10-K"
+      },
+      "prior": {
+        "issuer": "NVDA",
+        "period_end": "2025-01-26",
+        "fy": 2025,
+        "revenue": 130497,
+        "gross_profit": 97858,
+        "research_and_development": 12914,
+        "operating_income": 81453,
+        "net_income": 72880,
+        "operating_cash_flow": 64089,
+        "capex": 3236,
+        "free_cash_flow": 60853,
+        "segment": 115186,
+        "royalties": null,
+        "licensing": null,
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+        "gross_margin": 74.98869705816992,
+        "operating_margin": 62.417526839697466,
+        "net_margin": 55.84802715771244,
+        "rd_intensity": 9.896012935163261,
+        "capex_pct": 2.479750492348483,
+        "fcf_pct": 46.63172333463604,
+        "conversion": 0.8793770581778265,
+        "growth": 114.20340763599354,
+        "rd_growth": 48.864553314121025,
+        "capex_growth": 202.71281571562207,
+        "segment_growth": null,
+        "incremental_margin": 69.68163851958319,
+        "cagr3": 69.25470878444982,
+        "cagr4": null,
+        "source_date": "2026-02-25",
+        "source_type": "10-K"
+      },
+      "product": {
+        "chunk": "8c919dde3327b757c09bf7cc0b2cc23861619df2a6ee1d2f3a3942357487a9cd",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing",
+        "edition": "2024-03-18",
+        "product": "Blackwell"
+      },
+      "trailing": [
+        {
+          "issuer": "NVDA",
+          "period_end": "2025-07-27",
+          "fy": 2026,
+          "q": 2,
+          "revenue": 46743,
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+          "research_and_development": 4291,
+          "operating_income": 28440,
+          "net_income": 26422,
+          "published": "2025-08-27",
+          "source_date": "2025-08-27",
+          "source_type": "10-Q"
+        },
+        {
+          "issuer": "NVDA",
+          "period_end": "2025-10-26",
+          "fy": 2026,
+          "q": 3,
+          "revenue": 57006,
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+          "research_and_development": 4705,
+          "operating_income": 36010,
+          "net_income": 31910,
+          "published": "2025-11-19",
+          "source_date": "2025-11-19",
+          "source_type": "10-Q"
+        },
+        {
+          "issuer": "NVDA",
+          "period_end": "2026-04-26",
+          "fy": 2027,
+          "q": 1,
+          "revenue": 81615,
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+          "research_and_development": 6321,
+          "operating_income": 53536,
+          "net_income": 58321,
+          "published": "2026-05-20",
+          "source_date": "2026-05-20",
+          "source_type": "10-Q"
+        },
+        {
+          "issuer": "NVDA",
+          "period_end": "2026-01-25",
+          "fy": 2026,
+          "q": 4,
+          "revenue": 68127,
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm",
+          "research_and_development": 5512,
+          "operating_income": 44299,
+          "net_income": 42960,
+          "published": "2026-02-25",
+          "source_date": "2026-02-25",
+          "source_type": "8-K"
+        }
+      ]
+    },
+    "AMD": {
+      "anchor": {
+        "issuer": "AMD",
+        "fy": 2020,
+        "revenue": 9763,
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm",
+        "source_date": "2023-02-27",
+        "source_type": "10-K"
+      },
+      "annual": {
+        "issuer": "AMD",
+        "period_end": "2025-12-27",
+        "fy": 2025,
+        "revenue": 34639,
+        "gross_profit": 17152,
+        "research_and_development": 8091,
+        "operating_income": 3694,
+        "net_income": 4335,
+        "operating_cash_flow": 6493,
+        "capex": 974,
+        "free_cash_flow": 5519,
+        "segment": 16635,
+        "royalties": null,
+        "licensing": null,
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+        "gross_margin": 49.516441005802704,
+        "operating_margin": 10.664280146655504,
+        "net_margin": 12.514795461762754,
+        "rd_intensity": 23.358064609255464,
+        "capex_pct": 2.811859464765149,
+        "fcf_pct": 15.93290799387973,
+        "conversion": 1.4978085351787773,
+        "growth": 34.33779329067288,
+        "rd_growth": 25.325278810408914,
+        "capex_growth": 53.144654088050316,
+        "segment_growth": 32.244216551395176,
+        "incremental_margin": 20.26202846171222,
+        "cagr3": 13.643599335368428,
+        "cagr4": 20.491251645171026,
+        "source_date": "2026-02-04",
+        "source_type": "10-K"
+      },
+      "prior": {
+        "issuer": "AMD",
+        "period_end": "2024-12-28",
+        "fy": 2024,
+        "revenue": 25785,
+        "gross_profit": 12725,
+        "research_and_development": 6456,
+        "operating_income": 1900,
+        "net_income": 1641,
+        "operating_cash_flow": 3041,
+        "capex": 636,
+        "free_cash_flow": 2405,
+        "segment": 12579,
+        "royalties": null,
+        "licensing": null,
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+        "gross_margin": 49.350397517936784,
+        "operating_margin": 7.36862516967229,
+        "net_margin": 6.364165212332751,
+        "rd_intensity": 25.03781268179174,
+        "capex_pct": 2.4665503199534613,
+        "fcf_pct": 9.327128175295714,
+        "conversion": 1.8531383302864106,
+        "growth": 13.690476190476186,
+        "rd_growth": 9.945504087193457,
+        "capex_growth": 16.483516483516492,
+        "segment_growth": null,
+        "incremental_margin": 48.27697262479871,
+        "cagr3": 16.20048775845504,
+        "cagr4": null,
+        "source_date": "2026-02-04",
+        "source_type": "10-K"
+      },
+      "product": {
+        "chunk": "76e6c0f2f2d1a5a880a30146e08b209f5d67f4c9ce56a8d084ee9b60d6c43865",
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1255/amd-unveils-vision-for-an-open-ai-ecosystem-detailing-new-silicon-software-and-systems-at-advancing-ai-2025",
+        "edition": "2025-06-12",
+        "product": "MI350"
+      },
+      "trailing": [
+        {
+          "issuer": "AMD",
+          "period_end": "2025-06-28",
+          "fy": 2025,
+          "q": 2,
+          "revenue": 7685,
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm",
+          "research_and_development": 1894,
+          "operating_income": -134,
+          "net_income": 872,
+          "published": "2025-08-06",
+          "source_date": "2025-08-06",
+          "source_type": "10-Q"
+        },
+        {
+          "issuer": "AMD",
+          "period_end": "2025-09-27",
+          "fy": 2025,
+          "q": 3,
+          "revenue": 9246,
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm",
+          "research_and_development": 2139,
+          "operating_income": 1270,
+          "net_income": 1243,
+          "published": "2025-11-05",
+          "source_date": "2025-11-05",
+          "source_type": "10-Q"
+        },
+        {
+          "issuer": "AMD",
+          "period_end": "2026-03-28",
+          "fy": 2026,
+          "q": 1,
+          "revenue": 10253,
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm",
+          "research_and_development": 2397,
+          "operating_income": 1476,
+          "net_income": 1383,
+          "published": "2026-05-06",
+          "source_date": "2026-05-06",
+          "source_type": "10-Q"
+        },
+        {
+          "issuer": "AMD",
+          "period_end": "2025-12-27",
+          "fy": 2025,
+          "q": 4,
+          "revenue": 10270,
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/q42025991.htm",
+          "research_and_development": 2330,
+          "operating_income": 1752,
+          "net_income": 1511,
+          "published": "2026-02-03",
+          "source_date": "2026-02-03",
+          "source_type": "8-K"
+        }
+      ]
+    },
+    "GOOGL": {
+      "anchor": {
+        "issuer": "GOOGL",
+        "fy": 2020,
+        "revenue": 182527,
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm",
+        "source_date": "2023-02-03",
+        "source_type": "10-K"
+      },
+      "annual": {
+        "issuer": "GOOGL",
+        "period_end": "2025-12-31",
+        "fy": 2025,
+        "revenue": 402836,
+        "gross_profit": 240301,
+        "research_and_development": 61087,
+        "operating_income": 129039,
+        "net_income": 132170,
+        "operating_cash_flow": 164713,
+        "capex": 91447,
+        "free_cash_flow": 73266,
+        "segment": 58705,
+        "royalties": null,
+        "licensing": null,
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+        "gross_margin": 59.65231508603998,
+        "operating_margin": 32.032638592380025,
+        "net_margin": 32.80987796522654,
+        "rd_intensity": 15.164235569810046,
+        "capex_pct": 22.700801318650765,
+        "fcf_pct": 18.187550268595658,
+        "conversion": 1.2462207762729818,
+        "growth": 15.090081081544371,
+        "rd_growth": 23.843409155414985,
+        "capex_growth": 74.06871609403257,
+        "segment_growth": 35.80004163871475,
+        "incremental_margin": 31.52145102048544,
+        "cagr3": 12.511745609215975,
+        "cagr4": 11.822709300933298,
+        "source_date": "2026-02-05",
+        "source_type": "10-K"
+      },
+      "prior": {
+        "issuer": "GOOGL",
+        "period_end": "2024-12-31",
+        "fy": 2024,
+        "revenue": 350018,
+        "gross_profit": 203712,
+        "research_and_development": 49326,
+        "operating_income": 112390,
+        "net_income": 100118,
+        "operating_cash_flow": 125299,
+        "capex": 52535,
+        "free_cash_flow": 72764,
+        "segment": 43229,
+        "royalties": null,
+        "licensing": null,
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+        "gross_margin": 58.20043540617911,
+        "operating_margin": 32.1097772114577,
+        "net_margin": 28.603671811164,
+        "rd_intensity": 14.092418104211783,
+        "capex_pct": 15.009228096840735,
+        "fcf_pct": 20.788645155392008,
+        "conversion": 1.2515132144069998,
+        "growth": 13.86624332290156,
+        "rd_growth": 8.583001298787064,
+        "capex_growth": 62.89417382406748,
+        "segment_growth": null,
+        "incremental_margin": 65.91826201201201,
+        "cagr3": 10.754330242226517,
+        "cagr4": null,
+        "source_date": "2026-02-05",
+        "source_type": "10-K"
+      },
+      "product": {
+        "chunk": "aff192a83fe71558e0e91cd7e2422321de50ed2e9392c2908f37d6ec6200693a",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/",
+        "edition": "2025-04-23",
+        "product": "Ironwood"
+      }
+    },
+    "ARM": {
+      "anchor": {
+        "issuer": "ARM",
+        "fy": 2021,
+        "revenue": 2027,
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000119312523216983/d393891df1.htm",
+        "source_date": "2023-08-21",
+        "source_type": "F-1"
+      },
+      "annual": {
+        "issuer": "ARM",
+        "period_end": "2026-03-31",
+        "fy": 2026,
+        "revenue": 4920,
+        "gross_profit": 4799,
+        "research_and_development": 2776,
+        "operating_income": 900,
+        "net_income": 904,
+        "operating_cash_flow": 1524,
+        "capex": 545,
+        "free_cash_flow": 979,
+        "segment": null,
+        "royalties": 2613,
+        "licensing": 2307,
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+        "gross_margin": 97.54065040650407,
+        "operating_margin": 18.29268292682927,
+        "net_margin": 18.3739837398374,
+        "rd_intensity": 56.422764227642276,
+        "capex_pct": 11.077235772357724,
+        "fcf_pct": 19.898373983739837,
+        "conversion": 1.6858407079646018,
+        "growth": 22.785126029448467,
+        "rd_growth": 34.041525832930944,
+        "capex_growth": 148.8584474885845,
+        "segment_growth": null,
+        "incremental_margin": 7.5575027382256295,
+        "cagr3": 22.460904564604988,
+        "cagr4": 16.152821616759528,
+        "source_date": "2026-05-26",
+        "source_type": "20-F"
+      },
+      "prior": {
+        "issuer": "ARM",
+        "period_end": "2025-03-31",
+        "fy": 2025,
+        "revenue": 4007,
+        "gross_profit": 3886,
+        "research_and_development": 2071,
+        "operating_income": 831,
+        "net_income": 792,
+        "operating_cash_flow": 397,
+        "capex": 219,
+        "free_cash_flow": 178,
+        "segment": null,
+        "royalties": 2168,
+        "licensing": 1839,
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+        "gross_margin": 96.9802845021213,
+        "operating_margin": 20.73870726229099,
+        "net_margin": 19.765410531569753,
+        "rd_intensity": 51.684552033940605,
+        "capex_pct": 5.4654354878961815,
+        "fcf_pct": 4.442226104317444,
+        "conversion": 0.5012626262626263,
+        "growth": 23.940612434271568,
+        "rd_growth": 4.648812531581603,
+        "capex_growth": 138.0434782608696,
+        "segment_growth": null,
+        "incremental_margin": 93.02325581395348,
+        "cagr3": 14.02264177950645,
+        "cagr4": null,
+        "source_date": "2026-05-26",
+        "source_type": "20-F"
+      },
+      "product": {
+        "chunk": "21b8cea5dd3c67c29d7acaf89f5aded7285c1b6b6e20abb73e201b4ba388c385",
+        "url": "https://newsroom.arm.com/news/enabling-ai-infrastructure-on-arm",
+        "edition": "2025-10-20",
+        "product": "Neoverse"
+      }
+    }
+  }
+}
