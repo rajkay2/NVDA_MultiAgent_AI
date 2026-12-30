@@ -1,0 +1,134 @@
+[
+  {
+    "id": "dispatch",
+    "text": "AMD shipped 500 MI450 GPUs to Oracle in March 2025 under contract A1.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "receipt",
+    "text": "Oracle received 400 MI450 GPUs from AMD in March 2025 under contract A1.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "acceptance",
+    "text": "Oracle accepted 380 MI450 GPUs from AMD in April 2025 under contract A1.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "mirror",
+    "text": "Oracle received 400 MI450 GPUs from AMD in March 2025 under contract A1.",
+    "family": "mirror",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "confirmation",
+    "text": "Oracle received 400 MI450 GPUs from AMD in March 2025 under contract A1.",
+    "family": "auditor",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "one",
+    "text": "Amazon received 400 N700 CPUs from Arm in March 2025 under contract A2.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "two",
+    "text": "Amazon received 400 N700 CPUs from Arm in May 2025 under contract A3.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "three",
+    "text": "Amazon received 600 N700 CPUs from Arm in April 2025 under contract A4.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "other",
+    "text": "Amazon received 400 N700 CPUs from Arm in March 2025 under contract A5.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "errata",
+    "text": "Meta received 20 B200 GPUs from NVIDIA in March 2025 under contract D1.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "disputed",
+    "text": "Meta received 30 B200 GPUs from NVIDIA in March 2025 under contract D1.",
+    "family": "auditor",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "rolling",
+    "text": "Google received 400 X700 GPUs year to date through March 2025. Google received 900 X700 GPUs year to date through May 2025.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "snapshots",
+    "text": "Google had 200 H200 GPUs in service as of April 2025. Google had 310 H200 GPUs in service as of May 2025.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "periods",
+    "text": "IBM received 800 P900 GPUs during Q1 2025. IBM received 300 P900 GPUs during March 2025.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "invoices",
+    "text": "Oracle paid $1,000 for MI450 from AMD in May 2025. Oracle paid $180 per unit for MI300X from AMD in May 2025.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "rental",
+    "text": "Google quoted $3.50 per hour for T900 TPU rental.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "coord",
+    "text": "Microsoft ordered 800 T800 TPUs and received 600 T800 TPUs in May 2025.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "rumor",
+    "text": "Oracle paid $160 per unit for R400 in May 2025, according to an unverified rumor.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "denial",
+    "text": "IBM denied that IBM received 900 H100 GPUs from NVIDIA in April 2025.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "kit",
+    "text": "Each R100 rack contains 48 B200 GPUs. NVIDIA shipped 20 R100 racks to Meta in May 2025.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "units",
+    "text": "IBM received 25 X900 GPUs from AMD in May 2025 under contract Z1. IBM paid $5,000 for X900 from AMD in May 2025 under contract Z1.",
+    "family": "ledger",
+    "published": "2025-06-01"
+  },
+  {
+    "id": "later",
+    "text": "Oracle received 999 MI450 GPUs from AMD in July 2025 under contract A6.",
+    "family": "ledger",
+    "published": "2025-07-31"
+  }
+]

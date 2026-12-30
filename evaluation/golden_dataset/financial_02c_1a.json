@@ -1,0 +1,332 @@
+{
+  "cutoff": "2025-06-01",
+  "cases": [
+    {
+      "id": "V01",
+      "question": "NVIDIA H100 revenue FY2024",
+      "expected": {
+        "scope": "product",
+        "route": "clarify",
+        "values": []
+      }
+    },
+    {
+      "id": "V02",
+      "question": "AMD gaming revenue Q1 FY2025",
+      "expected": {
+        "scope": "segment",
+        "route": "clarify",
+        "values": []
+      }
+    },
+    {
+      "id": "V03",
+      "question": "AMD MI350 gross margin on sales",
+      "expected": {
+        "scope": "product",
+        "route": "clarify",
+        "values": []
+      }
+    },
+    {
+      "id": "V04",
+      "question": "What was NVIDIA revenue per share?",
+      "expected": {
+        "scope": "per_share",
+        "route": "clarify",
+        "values": []
+      }
+    },
+    {
+      "id": "V05",
+      "question": "NVIDIA quarterly revenue for FY2024",
+      "expected": {
+        "values": [
+          32,
+          26,
+          22,
+          20
+        ],
+        "labels": [
+          "FY2024 Q4",
+          "FY2024 Q3",
+          "FY2024 Q2",
+          "FY2024 Q1"
+        ]
+      }
+    },
+    {
+      "id": "V06",
+      "question": "NVIDIA revenue last six quarters",
+      "expected": {
+        "values": [
+          25,
+          32,
+          26,
+          22,
+          20,
+          null
+        ],
+        "labels": [
+          "FY2025 Q1",
+          "FY2024 Q4",
+          "FY2024 Q3",
+          "FY2024 Q2",
+          "FY2024 Q1",
+          "FY2023 Q4"
+        ]
+      }
+    },
+    {
+      "id": "V07",
+      "question": "NVIDIA revenue Q1 FY2025 vs previous year",
+      "expected": {
+        "values": [
+          25,
+          20
+        ],
+        "labels": [
+          "FY2025 Q1",
+          "FY2024 Q1"
+        ]
+      }
+    },
+    {
+      "id": "V08",
+      "question": "NVIDIA FY2024 revenue",
+      "expected": {
+        "values": [
+          100
+        ],
+        "basis": "REPORTED",
+        "status": "DERIVED",
+        "decision": "qualified"
+      }
+    },
+    {
+      "id": "V09",
+      "question": "Arm FY2024 revenue",
+      "expected": {
+        "values": [
+          400
+        ],
+        "basis": "REPORTED",
+        "status": "INCOMPLETE",
+        "decision": "qualified"
+      }
+    },
+    {
+      "id": "V10",
+      "question": "AMD FY2024 R&D expenditure",
+      "expected": {
+        "values": [
+          36
+        ],
+        "status": "INCOMPLETE",
+        "decision": "qualified"
+      }
+    },
+    {
+      "id": "V11",
+      "question": "AMD FY2024 revenue",
+      "expected": {
+        "values": [
+          null
+        ],
+        "observed": 300,
+        "status": "CONFLICT",
+        "decision": "withheld",
+        "sources": 5
+      }
+    },
+    {
+      "id": "V12",
+      "question": "AMD Q1 FY2024 gross margin",
+      "expected": {
+        "values": [
+          null
+        ],
+        "status": "CONFLICT",
+        "components": [
+          "INCOMPLETE",
+          "CONFLICT"
+        ]
+      }
+    },
+    {
+      "id": "V13",
+      "question": "Google FY2024 revenue",
+      "policy": "strict",
+      "expected": {
+        "values": [
+          200
+        ],
+        "status": "VERIFIED",
+        "sources": 5,
+        "decision": "eligible"
+      }
+    },
+    {
+      "id": "V14",
+      "question": "NVDA Q4 FY2024 revenue",
+      "expected": {
+        "values": [
+          32
+        ],
+        "basis": "DERIVED",
+        "sources": 4
+      }
+    },
+    {
+      "id": "V15",
+      "question": "NVDA TTM revenue",
+      "expected": {
+        "values": [
+          105
+        ],
+        "basis": "CALCULATED",
+        "sources": 5
+      }
+    },
+    {
+      "id": "V16",
+      "question": "Arm TTM revenue",
+      "expected": {
+        "values": [
+          null
+        ],
+        "missing": [
+          "FY2024 Q2",
+          "FY2024 Q3",
+          "FY2024 Q4"
+        ],
+        "status": "INCOMPLETE"
+      }
+    },
+    {
+      "id": "V17",
+      "question": "Compare NVDA and AMD R&D intensity Q1 FY2025",
+      "expected": {
+        "values": [
+          12,
+          12
+        ],
+        "comparable": true,
+        "basis": "CALCULATED"
+      }
+    },
+    {
+      "id": "V18",
+      "question": "NVIDIA FY2024 revenue",
+      "policy": "strict",
+      "expected": {
+        "values": [
+          null
+        ],
+        "observed": 100,
+        "decision": "withheld"
+      }
+    },
+    {
+      "id": "V19",
+      "question": "AMD TTM revenue",
+      "policy": "diagnostic",
+      "expected": {
+        "values": [
+          null
+        ],
+        "observed": 314,
+        "decision": "withheld"
+      }
+    },
+    {
+      "id": "V20",
+      "question": "Zero revenue denominator",
+      "fixture": {
+        "metric": "gross_margin",
+        "amounts": [
+          40,
+          0
+        ]
+      },
+      "expected": {
+        "value": null,
+        "status": "UNVERIFIED"
+      }
+    },
+    {
+      "id": "V21",
+      "question": "Operating loss on positive sales",
+      "fixture": {
+        "metric": "operating_margin",
+        "amounts": [
+          -15,
+          100
+        ]
+      },
+      "expected": {
+        "value": -15,
+        "status": "REPORTED"
+      }
+    },
+    {
+      "id": "V22",
+      "question": "Negative prior revenue",
+      "fixture": {
+        "metric": "revenue_growth",
+        "amounts": [
+          25,
+          -20
+        ]
+      },
+      "expected": {
+        "value": null,
+        "status": "UNVERIFIED"
+      }
+    },
+    {
+      "id": "V23",
+      "question": "CapEx recorded as cash outflow",
+      "fixture": {
+        "metric": "free_cash_flow",
+        "amounts": [
+          40,
+          -12
+        ],
+        "capex": "signed_outflow"
+      },
+      "expected": {
+        "value": 28,
+        "status": "REPORTED"
+      }
+    },
+    {
+      "id": "V24",
+      "question": "52 versus 53 weeks",
+      "fixture": {
+        "weeks": [
+          52,
+          53
+        ]
+      },
+      "expected": {
+        "comparable": false,
+        "issue": "duration"
+      }
+    },
+    {
+      "id": "V25",
+      "question": "Different revenue recognition bases",
+      "fixture": {
+        "bases": [
+          "Revenues",
+          "SalesRevenueNet"
+        ]
+      },
+      "expected": {
+        "comparable": false,
+        "issue": "accounting basis"
+      }
+    }
+  ]
+}

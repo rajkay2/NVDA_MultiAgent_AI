@@ -1,0 +1,3 @@
+product,units,period_end,classification,published,source
+Example-A,80,2025-03-31,reported,2025-05-01,https://example.org/A-shipped
+Example-N,100,2025-03-31,estimated,2025-05-01,https://example.org/N-estimate

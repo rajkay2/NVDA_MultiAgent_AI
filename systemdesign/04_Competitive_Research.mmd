@@ -1,0 +1,30 @@
+flowchart TD
+    Q[Executive question] --> S{Request type}
+    S -->|Fiscal lookup| L[Qwen3 4B supervisor]
+    S -->|Competitive research| P[Qwen3 4B planner]
+    P --> V{Plan valid?}
+    V -->|No| F[Use authorized tasks]
+    V -->|Yes| A[Dispatch required specialists]
+    F --> A
+    L --> A
+    A --> NVDA[NVIDIA]
+    A --> AMD[AMD]
+    A --> GOOGL[Alphabet]
+    A --> ARM[Arm]
+    X[Exa discovery] --> H[Local filing extracts and source dates]
+    H --> D[(DuckDB)]
+    C[Issuer product announcements] --> R[ChromaDB and BM25]
+    D --> T[LangChain evidence tools]
+    R --> T
+    T -.-> A
+    NVDA --> E[Financial executor]
+    AMD --> E
+    GOOGL --> E
+    ARM --> E
+    E -->|Lookup| W[Qwen3 8B sentence selection]
+    E -->|Research| B[Evidence-bound calculations and answers]
+    W --> G[Replay and validation]
+    B --> G
+    G --> U[Release supported claims and disclose gaps]
+    G -.->|One writer correction on lookup| W
+    G -.-> LS[Local LangSmith trace]

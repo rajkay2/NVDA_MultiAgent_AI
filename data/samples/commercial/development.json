@@ -1,0 +1,56 @@
+[
+  {
+    "id": "orders",
+    "publisher": "OCI",
+    "published": "2025-05-20",
+    "text": "Oracle ordered 1,200 MI450 GPUs from AMD in March 2025. Oracle received 800 MI450 GPUs from AMD in May 2025."
+  },
+  {
+    "id": "install",
+    "publisher": "OCI",
+    "published": "2025-05-20",
+    "text": "Oracle installed 640 MI450 GPUs in May 2025. Oracle put 500 MI450 GPUs into service in May 2025."
+  },
+  {
+    "id": "contract",
+    "publisher": "AMD",
+    "published": "2025-05-20",
+    "text": "AMD shipped 320 MI355X GPUs to Meta in April 2025. AMD may ship 600 MI355X GPUs to Oracle."
+  },
+  {
+    "id": "denial",
+    "publisher": "GOOGL",
+    "published": "2025-05-20",
+    "text": "Google did not ship 900 T900 TPUs to Meta. Google plans to deploy 700 T900 TPUs in 2026."
+  },
+  {
+    "id": "racks",
+    "publisher": "NVDA",
+    "published": "2025-05-20",
+    "text": "Each R100 rack contains 48 B200 GPUs. NVIDIA shipped 20 R100 racks to Meta in May 2025."
+  },
+  {
+    "id": "price",
+    "publisher": "OCI",
+    "published": "2025-05-20",
+    "text": "Oracle discussed MI450 while Meta paid $150 per unit for MI355X from AMD in May 2025."
+  },
+  {
+    "id": "cash",
+    "publisher": "OCI",
+    "published": "2025-05-20",
+    "text": "Oracle paid $180 per unit for MI300X from AMD in May 2025. Oracle expects to pay $140 per unit for MI450."
+  },
+  {
+    "id": "cloud",
+    "publisher": "GOOGL",
+    "published": "2025-05-20",
+    "text": "Google quoted $3.50 per hour for T900 TPU rental. Google estimated a T900 purchase price of $800."
+  },
+  {
+    "id": "future",
+    "publisher": "AMD",
+    "published": "2025-08-27",
+    "text": "AMD shipped 200 MI450 GPUs to Amazon in August 2025."
+  }
+]

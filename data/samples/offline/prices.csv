@@ -1,0 +1,5 @@
+provider,product,region,commitment,unit,accelerators,usd,observed,url
+OCI,DEMO-A,test,example,gpu-hour,8,2,2025-05-01,https://example.org/oci
+AWS,DEMO-B,test,example,instance-hour,8,24,2025-05-01,https://example.org/aws
+GCP,DEMO-C,test,example,chip-hour,1,1,2025-05-01,https://example.org/gcp
+AZURE,DEMO-D,test,example,instance-hour,4,10,2025-05-01,https://example.org/azure

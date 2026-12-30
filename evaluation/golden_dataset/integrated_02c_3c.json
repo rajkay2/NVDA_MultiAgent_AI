@@ -1,0 +1,398 @@
+[
+  {
+    "id": "E91",
+    "question": "What exact price did IBM pay for MI300X?",
+    "group": "entities",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "insufficient",
+    "observations": []
+  },
+  {
+    "id": "E92",
+    "question": "What exact price did ZenithCloud pay for MI300X?",
+    "group": "entities",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "clarify",
+    "observations": []
+  },
+  {
+    "id": "E93",
+    "question": "What price per unit did OCI pay for MI300X in May 2025?",
+    "group": "entities",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "transaction:180:USD/unit"
+    ]
+  },
+  {
+    "id": "E94",
+    "question": "How many N700 CPUs did AWS receive in April 2025?",
+    "group": "entities",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "received:600:CPU"
+    ]
+  },
+  {
+    "id": "E95",
+    "question": "How many MI450 GPUs did AMD ship to Oracle?",
+    "group": "lifecycle",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "shipped:500:GPU"
+    ]
+  },
+  {
+    "id": "E96",
+    "question": "How many MI450 GPUs did Oracle receive from AMD?",
+    "group": "lifecycle",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "received:400:GPU"
+    ]
+  },
+  {
+    "id": "E97",
+    "question": "How many MI450 GPUs did Oracle accept from AMD?",
+    "group": "lifecycle",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "accepted:380:GPU"
+    ]
+  },
+  {
+    "id": "E98",
+    "question": "How many R100 racks did Meta receive from NVIDIA?",
+    "group": "lifecycle",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "insufficient",
+    "observations": []
+  },
+  {
+    "id": "E99",
+    "question": "How many MI450 GPUs did Oracle receive in March 2025?",
+    "group": "identity",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "received:400:GPU"
+    ],
+    "sources": 3
+  },
+  {
+    "id": "E100",
+    "question": "List N700 CPUs Amazon received in March 2025",
+    "group": "identity",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "received:400:CPU",
+      "received:400:CPU"
+    ],
+    "contracts": [
+      "A2",
+      "A5"
+    ]
+  },
+  {
+    "id": "E101",
+    "question": "Sum documented N700 CPUs Amazon received in 2025",
+    "group": "identity",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "received:400:CPU",
+      "received:400:CPU",
+      "received:400:CPU",
+      "received:600:CPU"
+    ],
+    "calculation": "sum:1800:CPU"
+  },
+  {
+    "id": "E102",
+    "question": "How many B200 GPUs did Meta receive in March 2025?",
+    "group": "identity",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "conflict",
+    "observations": []
+  },
+  {
+    "id": "E103",
+    "question": "How many X700 GPUs did Google receive year to date through May 2025?",
+    "group": "measurement",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "received:900:GPU"
+    ],
+    "basis": "cumulative"
+  },
+  {
+    "id": "E104",
+    "question": "Calculate incremental X700 GPUs Google received between March 2025 and May 2025",
+    "group": "measurement",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "received:400:GPU",
+      "received:900:GPU"
+    ],
+    "calculation": "difference:500:GPU"
+  },
+  {
+    "id": "E105",
+    "question": "How many H200 GPUs did Google have in service as of May 2025?",
+    "group": "measurement",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "operational:310:GPU"
+    ],
+    "basis": "snapshot"
+  },
+  {
+    "id": "E106",
+    "question": "Sum P900 GPUs IBM received during Q1 2025",
+    "group": "measurement",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "partial",
+    "observations": [
+      "received:800:GPU",
+      "received:300:GPU"
+    ],
+    "missing": [
+      "calculation"
+    ]
+  },
+  {
+    "id": "E107",
+    "question": "What price per unit did Oracle pay for MI450?",
+    "group": "units",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "insufficient",
+    "observations": []
+  },
+  {
+    "id": "E108",
+    "question": "What total payment did Oracle pay for MI450?",
+    "group": "units",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "transaction:1000:USD"
+    ]
+  },
+  {
+    "id": "E109",
+    "question": "What purchase price did Google pay for T900?",
+    "group": "units",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "insufficient",
+    "observations": []
+  },
+  {
+    "id": "E110",
+    "question": "What hourly rental price did Google quote for T900?",
+    "group": "units",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "rental:3.50:USD/hour"
+    ]
+  },
+  {
+    "id": "E111",
+    "question": "How many T800 TPUs did Microsoft order and receive?",
+    "group": "certainty",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "ordered:800:TPU",
+      "received:600:TPU"
+    ]
+  },
+  {
+    "id": "E112",
+    "question": "What exact price did Oracle pay for R400?",
+    "group": "certainty",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "insufficient",
+    "observations": []
+  },
+  {
+    "id": "E113",
+    "question": "How many H100 GPUs did IBM receive in April 2025?",
+    "group": "certainty",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "insufficient",
+    "observations": []
+  },
+  {
+    "id": "E114",
+    "question": "How many MI450 GPUs did Oracle receive in Q1 2025?",
+    "group": "time",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "received:400:GPU"
+    ]
+  },
+  {
+    "id": "E115",
+    "question": "How many MI450 GPUs did Oracle receive in Q2 2025?",
+    "group": "time",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "insufficient",
+    "observations": []
+  },
+  {
+    "id": "E116",
+    "question": "Compare duration-adjusted revenue growth for 52 and 53 weeks",
+    "group": "time",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "calendar",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [],
+    "calculation": "weekly_growth:0:%"
+  },
+  {
+    "id": "E117",
+    "question": "How many MI450 GPUs did OCI receive in March 2025?",
+    "group": "provenance",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "strict",
+    "status": "supported",
+    "observations": [
+      "received:400:GPU"
+    ],
+    "independent": true
+  },
+  {
+    "id": "E118",
+    "question": "Compare NVIDIA and AMD Q1 FY2025 revenue with filings",
+    "group": "provenance",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "demo",
+    "policy": "enhanced",
+    "status": "partial",
+    "observations": [],
+    "issuer": "NVDA",
+    "amount": 25,
+    "conflict": "AMD"
+  },
+  {
+    "id": "E119",
+    "question": "Estimate implied B200 GPUs from R100 racks NVIDIA shipped to Meta",
+    "group": "lineage",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "configuration:48:GPU",
+      "shipped:20:rack"
+    ],
+    "calculation": "multiply:960:GPU"
+  },
+  {
+    "id": "E120",
+    "question": "Calculate implied unit price IBM paid for X900 GPUs received under contract Z1",
+    "group": "lineage",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "temporal",
+    "policy": "enhanced",
+    "status": "supported",
+    "observations": [
+      "received:25:GPU",
+      "transaction:5000:USD"
+    ],
+    "calculation": "divide:200:USD/unit"
+  }
+]

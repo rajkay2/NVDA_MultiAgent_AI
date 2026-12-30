@@ -1,0 +1,27 @@
+{
+  "cik": "0001045810",
+  "filings": {
+    "recent": {
+      "form": [
+        "10-K",
+        "10-Q"
+      ],
+      "reportDate": [
+        "2024-12-31",
+        "2025-03-31"
+      ],
+      "filingDate": [
+        "2025-02-15",
+        "2025-05-15"
+      ],
+      "accessionNumber": [
+        "0000000000-25-000010",
+        "0000000000-25-000011"
+      ],
+      "primaryDocument": [
+        "synthetic.htm",
+        "synthetic.htm"
+      ]
+    }
+  }
+}

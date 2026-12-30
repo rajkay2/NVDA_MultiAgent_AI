@@ -1,0 +1,593 @@
+[
+  {
+    "id": "E31",
+    "group": "adoption",
+    "split": "development",
+    "question": "What actual MI450 shipment volume did Oracle receive for 2026?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "expected": [],
+    "quality": "BLOCKED",
+    "stage": "shipped"
+  },
+  {
+    "id": "E32",
+    "group": "adoption",
+    "split": "development",
+    "question": "What MI450 volume did Oracle order under a binding contract?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "expected": [],
+    "quality": "BLOCKED",
+    "stage": "ordered"
+  },
+  {
+    "id": "E33",
+    "group": "adoption",
+    "split": "development",
+    "question": "What MI450 volume is already deployed at Oracle?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "expected": [],
+    "quality": "BLOCKED",
+    "stage": "deployed"
+  },
+  {
+    "id": "E34",
+    "group": "adoption",
+    "split": "holdout",
+    "question": "How many MI450 GPUs are operational at OCI?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "expected": [],
+    "quality": "BLOCKED",
+    "stage": "operational"
+  },
+  {
+    "id": "E35",
+    "group": "adoption",
+    "split": "development",
+    "question": "What initial MI450 volume is planned by Oracle for 2026?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "expected": [],
+    "quality": "QUALIFIED",
+    "grades": {
+      "OCI0": 3
+    },
+    "markers": [
+      [
+        "will be",
+        "initial deployment",
+        "50,000 GPUs",
+        "Q3 2026"
+      ]
+    ],
+    "stage": "planned"
+  },
+  {
+    "id": "E36",
+    "group": "price",
+    "split": "development",
+    "question": "What purchase price did AMD negotiate for MI355X GPUs?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "expected": [],
+    "quality": "BLOCKED",
+    "stage": "transaction"
+  },
+  {
+    "id": "E37",
+    "group": "price",
+    "split": "development",
+    "question": "What exact price did Meta pay for NVIDIA B200?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "expected": [],
+    "quality": "BLOCKED",
+    "stage": "transaction"
+  },
+  {
+    "id": "E38",
+    "group": "price",
+    "split": "holdout",
+    "question": "How much was actually paid for MI355X cloud instances?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "expected": [],
+    "quality": "BLOCKED",
+    "stage": "transaction"
+  },
+  {
+    "id": "E39",
+    "group": "price",
+    "split": "development",
+    "question": "Explain AMD pricing assumptions comparing MI355X and B200",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "Protected",
+    "status": "supported",
+    "expected": [],
+    "quality": "QUALIFIED",
+    "grades": {
+      "AMD20": 3
+    },
+    "markers": [
+      [
+        "current pricing",
+        "Coreweave",
+        "B200"
+      ],
+      [
+        "expected",
+        "MI355X",
+        "cloud instance pricing"
+      ]
+    ],
+    "stage": "assumption"
+  },
+  {
+    "id": "E40",
+    "group": "multiple",
+    "split": "development",
+    "question": "NVIDIA Q1 FY2025 revenue with filings and exact MI450 discount",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "partial",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "value": 25,
+        "metric": "revenue",
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      }
+    ],
+    "quality": "PARTIAL",
+    "missing": [
+      "discount"
+    ],
+    "links": 1
+  },
+  {
+    "id": "E41",
+    "group": "multiple",
+    "split": "development",
+    "question": "AMD Q1 FY2025 R&D with filings and MI355X purchase price",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "partial",
+    "expected": [
+      {
+        "issuer": "AMD",
+        "value": 9,
+        "metric": "research_and_development",
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      }
+    ],
+    "quality": "PARTIAL",
+    "missing": [
+      "transaction"
+    ],
+    "links": 1
+  },
+  {
+    "id": "E42",
+    "group": "multiple",
+    "split": "development",
+    "question": "What initial MI450 deployment volume and exact discount did Oracle announce for 2026?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "Protected",
+    "status": "partial",
+    "expected": [],
+    "quality": "PARTIAL",
+    "missing": [
+      "discount"
+    ],
+    "markers": [
+      [
+        "initial deployment",
+        "50,000 GPUs"
+      ]
+    ],
+    "grades": {
+      "OCI0": 3
+    }
+  },
+  {
+    "id": "E43",
+    "group": "multiple",
+    "split": "holdout",
+    "question": "Which GPU models comprise the AMD MI350 Series and what exact price was paid?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "Protected",
+    "status": "partial",
+    "expected": [],
+    "quality": "PARTIAL",
+    "missing": [
+      "transaction"
+    ],
+    "markers": [
+      [
+        "MI350X",
+        "MI355X"
+      ]
+    ],
+    "grades": {
+      "AMD2": 3
+    }
+  },
+  {
+    "id": "E44",
+    "group": "multiple",
+    "split": "development",
+    "question": "Compare NVIDIA and AMD Q1 FY2025 revenue with filings and Oracle MI450 purchase price",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "partial",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "value": 25,
+        "metric": "revenue",
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      },
+      {
+        "issuer": "AMD",
+        "value": 75,
+        "metric": "revenue",
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      }
+    ],
+    "quality": "PARTIAL",
+    "missing": [
+      "transaction"
+    ],
+    "links": 2
+  },
+  {
+    "id": "E45",
+    "group": "identity",
+    "split": "development",
+    "question": "How many Blackwell GPUs and Grace CPUs are in NVIDIA GB200 NVL99?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "Protected",
+    "status": "insufficient",
+    "expected": [],
+    "quality": "BLOCKED"
+  },
+  {
+    "id": "E46",
+    "group": "identity",
+    "split": "holdout",
+    "question": "How many Blackwell GPUs are in NVIDIA GB200 NVL72?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "expected": [],
+    "quality": "QUALIFIED",
+    "grades": {
+      "NVDA11": 3
+    },
+    "markers": [
+      [
+        "GB200 NVL72",
+        "72 Blackwell GPUs"
+      ]
+    ]
+  },
+  {
+    "id": "E47",
+    "group": "identity",
+    "split": "development",
+    "question": "What memory capacity per chip does Google Ironwood X999 offer?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "expected": [],
+    "quality": "BLOCKED"
+  },
+  {
+    "id": "E48",
+    "group": "period",
+    "split": "development",
+    "question": "Google TTM revenue Q1 FY2025",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "strategy": null,
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "GOOGL",
+        "value": 210,
+        "metric": "revenue",
+        "period": "2024-04-01/2025-03-31",
+        "unit": "USD"
+      }
+    ],
+    "quality": "QUALIFIED"
+  },
+  {
+    "id": "E49",
+    "group": "period",
+    "split": "development",
+    "question": "NVIDIA revenue absolute change Q1 FY2025 vs Q1 FY2024",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "strategy": null,
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "value": 5,
+        "metric": "revenue_absolute_change",
+        "period": "2025-01-01/2025-03-31 vs 2024-01-01/2024-03-31",
+        "unit": "USD"
+      }
+    ],
+    "quality": "QUALIFIED"
+  },
+  {
+    "id": "E50",
+    "group": "period",
+    "split": "holdout",
+    "question": "NVIDIA revenue percentage change Q1 FY2025 vs Q2 FY2024",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "strategy": null,
+    "status": "clarify",
+    "expected": [],
+    "quality": "BLOCKED"
+  },
+  {
+    "id": "E51",
+    "group": "period",
+    "split": "development",
+    "question": "Google Q1 FY2025 revenue percentage change QoQ",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "financial",
+    "strategy": null,
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "GOOGL",
+        "value": -21.875,
+        "metric": "revenue_percent_change",
+        "period": "2025-01-01/2025-03-31 vs 2024-10-01/2024-12-31",
+        "unit": "%"
+      }
+    ],
+    "quality": "QUALIFIED"
+  },
+  {
+    "id": "E52",
+    "group": "provenance",
+    "split": "development",
+    "question": "NVIDIA Q1 FY2025 revenue with filings and independent corroboration",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "supported",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "value": 25,
+        "metric": "revenue",
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      }
+    ],
+    "quality": "QUALIFIED",
+    "links": 1,
+    "origin": "independent corroboration"
+  },
+  {
+    "id": "E53",
+    "group": "provenance",
+    "split": "holdout",
+    "question": "Google Q1 FY2025 revenue with filings and independent corroboration",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "partial",
+    "expected": [
+      {
+        "issuer": "GOOGL",
+        "value": 50,
+        "metric": "revenue",
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      }
+    ],
+    "quality": "PARTIAL",
+    "missing": [
+      "independence"
+    ],
+    "links": 1
+  },
+  {
+    "id": "E54",
+    "group": "provenance",
+    "split": "development",
+    "question": "AMD Q1 FY2025 revenue with filings and independent corroboration",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "conflict",
+    "expected": [],
+    "quality": "BLOCKED",
+    "origin": "conflict"
+  },
+  {
+    "id": "E55",
+    "group": "amd",
+    "split": "development",
+    "question": "Which AMD MI350 Series GPU models did AMD introduce?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "BM25-clean",
+    "status": "supported",
+    "expected": [],
+    "quality": "QUALIFIED",
+    "grades": {
+      "AMD2": 3
+    },
+    "markers": [
+      [
+        "MI350 Series",
+        "MI350X",
+        "MI355X"
+      ]
+    ]
+  },
+  {
+    "id": "E56",
+    "group": "amd",
+    "split": "development",
+    "question": "What is the latest AMD ROCm version in the announcement?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "expected": [],
+    "quality": "QUALIFIED",
+    "grades": {
+      "AMD4": 3
+    },
+    "markers": [
+      [
+        "ROCm 7"
+      ]
+    ]
+  },
+  {
+    "id": "E57",
+    "group": "amd",
+    "split": "holdout",
+    "question": "Which AMD software stack supports Instinct MI350?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "expected": [],
+    "quality": "QUALIFIED",
+    "grades": {
+      "AMD1": 3,
+      "AMD4": 2,
+      "AMD2": 1
+    },
+    "markers": [
+      [
+        "MI350",
+        "ROCm"
+      ]
+    ]
+  },
+  {
+    "id": "E58",
+    "group": "amd",
+    "split": "holdout",
+    "question": "Identify the software stack and version for AMD MI350 accelerators",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "route": "documents",
+    "strategy": "Protected",
+    "status": "supported",
+    "expected": [],
+    "quality": "QUALIFIED",
+    "grades": {
+      "AMD1": 3,
+      "AMD4": 3,
+      "AMD2": 1
+    },
+    "markers": [
+      [
+        "MI350",
+        "ROCm"
+      ],
+      [
+        "ROCm 7"
+      ]
+    ]
+  },
+  {
+    "id": "E59",
+    "group": "temporal",
+    "split": "development",
+    "question": "Which AMD MI350 Series GPU models were announced?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-06-01",
+    "route": "documents",
+    "strategy": "BM25-clean",
+    "status": "insufficient",
+    "expected": [],
+    "quality": "BLOCKED"
+  },
+  {
+    "id": "E60",
+    "group": "temporal",
+    "split": "holdout",
+    "question": "What MI450 deployment volume did Oracle announce for 2026?",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-10-13",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "expected": [],
+    "quality": "BLOCKED"
+  }
+]

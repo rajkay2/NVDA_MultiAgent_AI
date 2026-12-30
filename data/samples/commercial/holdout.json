@@ -1,0 +1,44 @@
+[
+  {
+    "id": "delivery",
+    "publisher": "ARM",
+    "published": "2025-05-20",
+    "text": "Amazon took delivery of 420 N700 CPUs from Arm in May 2025. Amazon installed 370 N700 CPUs in May 2025."
+  },
+  {
+    "id": "supply",
+    "publisher": "GOOGL",
+    "published": "2025-05-20",
+    "text": "Google delivered 210 T800 TPUs to Microsoft in April 2025. Amazon considered T800 while Microsoft purchased 60 X300 GPUs from NVIDIA."
+  },
+  {
+    "id": "price-bulletin",
+    "publisher": "GOOGL",
+    "published": "2025-05-20",
+    "text": "Microsoft paid $142.75 per unit for T800 from Google in May 2025. Amazon may have paid $88 per unit for T800 from Google."
+  },
+  {
+    "id": "equipment",
+    "publisher": "NVDA",
+    "published": "2025-05-20",
+    "text": "Each X500 server includes 12 X300 GPUs. NVIDIA shipped 15 X500 servers to Amazon."
+  },
+  {
+    "id": "service",
+    "publisher": "ARM",
+    "published": "2025-05-20",
+    "text": "Amazon ordered 450 N700 CPUs from Arm. Amazon has not put 370 N700 CPUs into service."
+  },
+  {
+    "id": "forecast",
+    "publisher": "GOOGL",
+    "published": "2025-05-20",
+    "text": "Google expects to ship 800 T800 TPUs to Amazon. Google quoted $2.80 per hour for T800 TPU rental."
+  },
+  {
+    "id": "future-order",
+    "publisher": "GOOGL",
+    "published": "2025-07-01",
+    "text": "Amazon ordered 800 T800 TPUs from Google."
+  }
+]

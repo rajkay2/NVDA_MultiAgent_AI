@@ -1,0 +1,5 @@
+ticker,product,product_type,available,source
+NVDA,Example-N,accelerator,2025-01-01,https://example.org/N
+AMD,Example-A,accelerator,2025-02-01,https://example.org/A
+GOOGL,Example-G,accelerator,2025-03-01,https://example.org/G
+ARM,Example-R,cpu,2025-04-01,https://example.org/R

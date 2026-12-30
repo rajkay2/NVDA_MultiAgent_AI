@@ -1,0 +1,26 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	ground(ground)
+	select(select)
+	tools(tools<hr/><small><em>__tools = get_financial_metric, get_financial_history, calculate_growth, calculate_financial_ratio, calculate_ttm, verify_financial_evidence</em></small>)
+	observe(observe)
+	finish(finish)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> ground;
+	ground -.-> finish;
+	ground -.-> select;
+	observe -.-> finish;
+	observe -.-> select;
+	observe -.-> tools;
+	select -.-> tools;
+	tools --> observe;
+	finish --> __end__;
+	select -. &nbsp;retry&nbsp; .-> select;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
