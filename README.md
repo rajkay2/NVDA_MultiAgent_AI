@@ -21,6 +21,7 @@ This project will compare single-agent research with parallel company specialist
 11. Run [02C.3B · Commercial evidence modeling and validation](notebooks/01_Knowledge_Foundation/02C_3B_Commercial_Evidence_Modeling_and_Validation.ipynb) to check buyer and seller relationships, shipment stages, pricing units and verification policies across 90 cases. See the [commercial evidence guide](docs/commercial-evidence.md).
 12. Run [02C.3C · Financial analysis with parallel company agents](notebooks/01_Knowledge_Foundation/02C_3C_Commercial_Event_Reconciliation_and_Temporal_Reasoning.ipynb) to follow LangChain tool calls through a LangGraph supervisor, planner and executor, inspect local LangSmith traces and run 120 checks. See the [financial orchestration guide](docs/financial-orchestration.md).
 13. Follow the [Ollama setup guide](docs/local-llm.md), then run [03A.1 · Local LLM and LangChain](notebooks/03_MultiAgent_Orchestration/03A_1_Local_LLM_and_LangChain.ipynb) to compare Qwen3 4B and 8B on eight structured financial requests using CPU inference.
+14. Run [03A.2 · Hybrid financial agent](notebooks/03_MultiAgent_Orchestration/03A_2_Hybrid_Financial_Agent.ipynb) to follow six LangChain tools through LangGraph, inspect local LangSmith traces and distinguish initial model choices from verified results. See the [agent guide](docs/hybrid-finance.md).
 
 From the repository root in PowerShell, run `./scripts/initialize-workspace.ps1` and `uv sync --locked`. Verify with `uv run --locked pytest -q`. No API key is needed.
 
