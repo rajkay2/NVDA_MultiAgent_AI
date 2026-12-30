@@ -1,4 +1,4 @@
-# Project3 | NVIDIA’s position in the AI economy
+# MAMR | NVIDIA’s position in the AI economy
 
 **Multi-agent competitive research and strategy simulation**
 
@@ -10,7 +10,7 @@ Design v1.0 · Pre-implementation · Repository `NVDA_MultiAgent_AI`
 
 **Engineering question.** When does parallel specialist research improve an answer enough to justify its extra cost and delay? Compare a single researcher, a specialist team and the full strategy workflow on the same evidence.
 
-[Project2](https://github.com/rajkay2/NVDA_RAG) traced how an event at NVIDIA might affect CoreWeave, Nebius, Applied Digital and IREN. Project3 follows the relationship in the other direction. A buyer’s choice of infrastructure can affect NVIDIA’s sales, bargaining power and profitability. We retain Project2’s hybrid retrieval, passage-level evidence, financial calculations and qualitative scenarios.
+[Project2](https://github.com/rajkay2/NVDA_RAG) traced how an event at NVIDIA might affect CoreWeave, Nebius, Applied Digital and IREN. MAMR (Multi Agent Market Researcher) follows the relationship in the other direction. A buyer’s choice of infrastructure can affect NVIDIA’s sales, bargaining power and profitability. We retain Project2’s hybrid retrieval, passage-level evidence, financial calculations and qualitative scenarios.
 
 The central hypothesis is that NVIDIA could lose share while growing revenue and gross profit. Test it separately for training and inference. A shift toward inference could favor specialized hardware where utilization is predictable. Migration costs, software maturity or supply shortages could reverse that conclusion.
 

@@ -1,0 +1,37 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	research(research)
+	planner(planner)
+	executor(executor)
+	writer(writer)
+	validator(validator)
+	correction(correction)
+	approve(approve)
+	partial(partial)
+	reject(reject)
+	clarify(clarify)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> research;
+	correction --> writer;
+	executor -.-> validator;
+	executor -.-> writer;
+	planner --> executor;
+	research --> planner;
+	validator -.-> approve;
+	validator -.-> clarify;
+	validator -. &nbsp;correct&nbsp; .-> correction;
+	validator -.-> partial;
+	validator -.-> reject;
+	writer --> validator;
+	approve --> __end__;
+	clarify --> __end__;
+	partial --> __end__;
+	reject --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

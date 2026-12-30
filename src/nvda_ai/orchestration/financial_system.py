@@ -11,7 +11,7 @@ from langchain_ollama import ChatOllama
 from langgraph.graph import END, START, StateGraph
 from langsmith import tracing_context
 from ollama import ResponseError
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 from nvda_ai.models.local_finance import chat
 
@@ -41,6 +41,7 @@ class Outline(BaseModel):
 class SystemState(State, total=False):
     findings: dict
     planning: str
+    planner_diagnostic: dict
     relative: list[dict]
     proposal: list[str]
     attempts: int
@@ -65,6 +66,42 @@ def ask(model, schema, instruction, data):
 
 
 MODEL_ERRORS = (ValueError, ConnectionError, TimeoutError, httpx.HTTPError, ResponseError)
+
+
+def plan_with_diagnostics(model, schema, instruction, payload, expected, check):
+    """Keep structured failure reasons and a bounded local model response for review."""
+    diagnostic = {"model": "qwen3:4b", "expected": expected, "attempted": True}
+    try:
+        response = model.invoke(
+            [
+                SystemMessage(content=instruction),
+                HumanMessage(content=json.dumps(payload, default=str) + " /no_think"),
+            ]
+        )
+        raw = response.content
+        diagnostic.update(
+            output=str(raw)[:4096],
+            tokens=response.response_metadata.get("eval_count"),
+            stop=response.response_metadata.get("done_reason"),
+        )
+        proposed = schema.model_validate_json(raw).model_dump()
+        diagnostic["proposed"] = proposed
+        reason = check(proposed)
+        if reason:
+            diagnostic["reason"] = reason
+            return None, diagnostic
+        diagnostic["reason"] = "accepted"
+        return proposed, diagnostic
+    except ValidationError as exc:
+        diagnostic.update(
+            reason="schema", errors=[(list(e["loc"]), e["type"]) for e in exc.errors()]
+        )
+    except MODEL_ERRORS as exc:
+        diagnostic.update(
+            reason="transport" if not isinstance(exc, ValueError) else "model_error",
+            error=type(exc).__name__,
+        )
+    return None, diagnostic
 
 
 def relative_changes(draft):
@@ -156,7 +193,7 @@ def compose(options, proposal):
     return text
 
 
-def build_system(root, *, team=None, planner=None, writer=None):
+def build_system(root, *, team=None, planner=None, writer=None, public_replay=None):
     if team is None:
         team = build_team(root)
     if planner is None:
@@ -168,38 +205,64 @@ def build_system(root, *, team=None, planner=None, writer=None):
         jobs, _ = authorized(s["question"], s["cutoff"])
         expected = steps(jobs)
         if not jobs:
-            return {"plan": [], "planning": "clarify"}
-        try:
-            answer = ask(
-                planner,
-                Analysis,
-                "Plan one task per clause and metric. Use the supplied metric names verbatim. "
-                "Group issuers within a clause in question order. Use difference for multiple issuers, "
-                "lookup otherwise. Preserve clause and metric order. No numbers or conclusions.",
-                {
-                    "question": s["question"],
-                    "assignments": [
-                        {
-                            "issuer": j.issuer,
-                            "clause": j.clause,
-                            "metrics": [
-                                m + ("_percent_change" if j.scope.cadence else "")
-                                for m in j.scope.metrics
-                            ],
-                        }
-                        for j in jobs.values()
-                    ],
-                },
-            )
-            tasks = answer.model_dump()["tasks"]
-            if tasks != [{k: step[k] for k in Request.model_fields} for step in expected]:
-                raise ValueError("Plan outside scope")
             return {
-                "plan": [{**step, **task} for step, task in zip(expected, tasks, strict=True)],
-                "planning": "qwen3:4b",
+                "plan": [],
+                "planning": "clarify",
+                "planner_diagnostic": {"attempted": False, "reason": "clarify"},
             }
-        except MODEL_ERRORS:
-            return {"plan": expected, "planning": "grounded fallback"}
+        if all(x["operation"] == "lookup" for x in expected):
+            return {
+                "plan": expected,
+                "planning": "direct lookup",
+                "planner_diagnostic": {"attempted": False, "reason": "lookup_only"},
+            }
+        required = [{k: step[k] for k in Request.model_fields} for step in expected]
+
+        def check(p):
+            if len(p["tasks"]) != len(required):
+                return "task_count"
+            for index, (task, target) in enumerate(zip(p["tasks"], required, strict=True)):
+                for field in target:
+                    if task[field] != target[field]:
+                        return f"task_{index + 1}_{field}_mismatch"
+            return ""
+
+        proposal, details = plan_with_diagnostics(
+            planner,
+            Analysis,
+            "Plan one task per clause and metric. Copy the integer clause identifiers, metric names "
+            "and issuer order. Use difference for multiple issuers within a clause, lookup otherwise. "
+            "Do not supply financial values or conclusions.",
+            {
+                "question": s["question"],
+                "assignments": [
+                    {
+                        "issuer": j.issuer,
+                        "clause": j.clause,
+                        "metrics": [
+                            m + ("_percent_change" if j.scope.cadence else "")
+                            for m in j.scope.metrics
+                        ],
+                    }
+                    for j in jobs.values()
+                ],
+            },
+            required,
+            check,
+        )
+        if proposal is None:
+            return {
+                "plan": expected,
+                "planning": "grounded fallback",
+                "planner_diagnostic": details,
+            }
+        return {
+            "plan": [
+                {**step, **task} for step, task in zip(expected, proposal["tasks"], strict=True)
+            ],
+            "planning": "qwen3:4b",
+            "planner_diagnostic": details,
+        }
 
     def calculate(s):
         try:
@@ -246,7 +309,11 @@ def build_system(root, *, team=None, planner=None, writer=None):
 
     def check(s):
         try:
-            review = validate(root, s)
+            review = (
+                validate(root, s, public_replay=public_replay)
+                if public_replay
+                else validate(root, s)
+            )
             if not verify_relative(s["draft"], s["relative"]):
                 raise ValueError("Relative result mismatch")
         except Exception as exc:  # noqa: BLE001 - never release an unverified draft
@@ -339,6 +406,9 @@ def run_system(graph, question, cutoff=date(2025, 6, 1)):
         if span["type"] == "llm":
             span["role"] = parents.get(span["parent"], "local_selection")
     spans[0].update(
-        status=state["review"]["status"], writer_attempts=state["attempts"], paid_api_usd=0
+        planner_reason=state["planner_diagnostic"]["reason"],
+        status=state["review"]["status"],
+        writer_attempts=state["attempts"],
+        paid_api_usd=0,
     )
     return state, spans
