@@ -1,0 +1,103 @@
+{
+  "revisions": {
+    "Q01": {
+      "answer": "ROCm.",
+      "grades": {
+        "AMD1": 3,
+        "AMD4": 2
+      },
+      "reason": "AMD1 names the stack alongside MI350. AMD4 names the version without identifying MI350."
+    },
+    "Q05": {
+      "answer": "Fifth-generation NVLink connects Blackwell GPUs, including in the NVL72 and HGX designs.",
+      "reason": "Replace the search instruction with a factual reference."
+    },
+    "Q09": {
+      "question": "Which Google TPU was designed specifically for inference?",
+      "grades": {
+        "GOOGL1": 2,
+        "GOOGL3": 2,
+        "GOOGL9": 2
+      },
+      "reason": "Scope the question to Google. GOOGL0 explicitly identifies the inference-first design."
+    },
+    "Q10": {
+      "grades": {
+        "GOOGL2": 3
+      },
+      "reason": "Both overlapping passages give both chip counts."
+    },
+    "Q13": {
+      "grades": {
+        "ARM4": 3
+      },
+      "reason": "Arm Total Design explicitly supports customization of Neoverse CSS."
+    },
+    "Q19": {
+      "grades": {
+        "OCI9": 3
+      },
+      "reason": "OCI9 repeats all three mechanisms at the chunk boundary."
+    }
+  },
+  "version": {
+    "id": "Q21",
+    "company": "AMD",
+    "question": "Which version did AMD describe as the latest release of its open-source AI software stack?",
+    "answer": "ROCm 7.",
+    "diverse": false,
+    "grades": {
+      "AMD0": 1,
+      "AMD1": 2,
+      "AMD4": 3,
+      "AMD6": 2,
+      "OCI8": 1
+    }
+  },
+  "bundles": [
+    {
+      "id": "M01",
+      "question": "Which software stack did AMD discuss alongside Instinct MI350 and what version did it describe as the latest?",
+      "facets": {
+        "MI350 and stack": "Q01",
+        "latest version": "Q21"
+      }
+    },
+    {
+      "id": "M02",
+      "question": "How many GPUs and CPUs are in GB200 NVL72 and how does the Blackwell RAS engine improve uptime?",
+      "facets": {
+        "rack counts": "Q06",
+        "diagnostics": "Q07"
+      }
+    },
+    {
+      "id": "M03",
+      "question": "What chip counts and per-chip HBM capacity and bandwidth did Google announce for Ironwood?",
+      "facets": {
+        "configurations": "Q10",
+        "HBM": "Q11"
+      }
+    },
+    {
+      "id": "M04",
+      "question": "How does Neoverse CSS support custom silicon and what performance-per-watt uplift does N3 claim over N2?",
+      "facets": {
+        "customization": [
+          "ARM3",
+          "ARM4",
+          "ARM5"
+        ],
+        "uplift": "Q14"
+      }
+    },
+    {
+      "id": "M05",
+      "question": "How many MI450 GPUs did Oracle plan initially and how can OCI tenants share GPU clusters?",
+      "facets": {
+        "deployment": "Q17",
+        "multi-tenancy": "Q19"
+      }
+    }
+  ]
+}

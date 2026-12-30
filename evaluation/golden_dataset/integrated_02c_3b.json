@@ -1,0 +1,695 @@
+[
+  {
+    "id": "E61",
+    "question": "How many MI450 GPUs did Oracle take delivery of for 2026?",
+    "group": "event",
+    "split": "extension",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "corpus": "public",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "quality": "BLOCKED",
+    "expected": [],
+    "events": []
+  },
+  {
+    "id": "E62",
+    "question": "How many MI450 GPUs did Oracle order from AMD?",
+    "group": "event",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "ordered",
+        "product": "MI450",
+        "value": 1200,
+        "unit": "GPU",
+        "buyer": "Oracle",
+        "seller": "AMD",
+        "source": "orders"
+      }
+    ]
+  },
+  {
+    "id": "E63",
+    "question": "What MI450 shipment volume did Oracle receive from AMD in May 2025?",
+    "group": "event",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "shipped",
+        "product": "MI450",
+        "value": 800,
+        "unit": "GPU",
+        "buyer": "Oracle",
+        "seller": "AMD",
+        "source": "orders"
+      }
+    ]
+  },
+  {
+    "id": "E64",
+    "question": "How many MI450 GPUs did Oracle install?",
+    "group": "event",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "deployed",
+        "product": "MI450",
+        "value": 640,
+        "unit": "GPU",
+        "buyer": "Oracle",
+        "seller": null,
+        "source": "install"
+      }
+    ]
+  },
+  {
+    "id": "E65",
+    "question": "How many MI450 GPUs did Oracle put into service?",
+    "group": "event",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "operational",
+        "product": "MI450",
+        "value": 500,
+        "unit": "GPU",
+        "buyer": "Oracle",
+        "seller": null,
+        "source": "install"
+      }
+    ]
+  },
+  {
+    "id": "E66",
+    "question": "How many N700 CPUs did Amazon take delivery of from Arm?",
+    "group": "event",
+    "split": "unseen",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "holdout",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "shipped",
+        "product": "N700",
+        "value": 420,
+        "unit": "CPU",
+        "buyer": "Amazon",
+        "seller": "Arm",
+        "source": "delivery"
+      }
+    ]
+  },
+  {
+    "id": "E67",
+    "question": "How many Blackwell GPUs did NVIDIA ship for GB200 NVL72?",
+    "group": "configuration",
+    "split": "extension",
+    "mode": "PUBLIC_DOCUMENTS",
+    "cutoff": "2025-12-31",
+    "corpus": "public",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "quality": "BLOCKED",
+    "expected": [],
+    "events": []
+  },
+  {
+    "id": "E68",
+    "question": "How many B200 GPUs does each R100 rack contain?",
+    "group": "configuration",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "configuration",
+        "product": "B200",
+        "value": 48,
+        "unit": "GPU",
+        "buyer": null,
+        "seller": null,
+        "source": "racks"
+      }
+    ]
+  },
+  {
+    "id": "E69",
+    "question": "How many B200 GPUs did NVIDIA ship to Meta?",
+    "group": "configuration",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "quality": "BLOCKED",
+    "expected": [],
+    "events": []
+  },
+  {
+    "id": "E70",
+    "question": "How many X500 servers did NVIDIA ship to Amazon?",
+    "group": "configuration",
+    "split": "unseen",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "holdout",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "shipped",
+        "product": "X500",
+        "value": 15,
+        "unit": "server",
+        "buyer": "Amazon",
+        "seller": "NVIDIA",
+        "source": "equipment"
+      }
+    ]
+  },
+  {
+    "id": "E71",
+    "question": "What exact price did Oracle pay for MI450?",
+    "group": "relationships",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "quality": "BLOCKED",
+    "expected": [],
+    "events": []
+  },
+  {
+    "id": "E72",
+    "question": "How many MI355X GPUs did AMD ship to Meta?",
+    "group": "relationships",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "shipped",
+        "product": "MI355X",
+        "value": 320,
+        "unit": "GPU",
+        "buyer": "Meta",
+        "seller": "AMD",
+        "source": "contract"
+      }
+    ]
+  },
+  {
+    "id": "E73",
+    "question": "How many MI355X GPUs did AMD ship to Oracle?",
+    "group": "relationships",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "quality": "BLOCKED",
+    "expected": [],
+    "events": []
+  },
+  {
+    "id": "E74",
+    "question": "How many T800 TPUs did Google deliver to Microsoft?",
+    "group": "relationships",
+    "split": "unseen",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "holdout",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "shipped",
+        "product": "T800",
+        "value": 210,
+        "unit": "TPU",
+        "buyer": "Microsoft",
+        "seller": "Google",
+        "source": "supply"
+      }
+    ]
+  },
+  {
+    "id": "E75",
+    "question": "How many T900 TPUs did Google ship to Meta?",
+    "group": "relationships",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "quality": "BLOCKED",
+    "expected": [],
+    "events": []
+  },
+  {
+    "id": "E76",
+    "question": "How many X300 GPUs did Amazon order from NVIDIA?",
+    "group": "relationships",
+    "split": "unseen",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "holdout",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "quality": "BLOCKED",
+    "expected": [],
+    "events": []
+  },
+  {
+    "id": "E77",
+    "question": "How many MI450 GPUs did Oracle order and receive?",
+    "group": "stages",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "ordered",
+        "product": "MI450",
+        "value": 1200,
+        "unit": "GPU",
+        "buyer": "Oracle",
+        "seller": "AMD",
+        "source": "orders"
+      },
+      {
+        "stage": "shipped",
+        "product": "MI450",
+        "value": 800,
+        "unit": "GPU",
+        "buyer": "Oracle",
+        "seller": "AMD",
+        "source": "orders"
+      }
+    ]
+  },
+  {
+    "id": "E78",
+    "question": "What MI450 volume did Oracle install and put into service?",
+    "group": "stages",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "deployed",
+        "product": "MI450",
+        "value": 640,
+        "unit": "GPU",
+        "buyer": "Oracle",
+        "seller": null,
+        "source": "install"
+      },
+      {
+        "stage": "operational",
+        "product": "MI450",
+        "value": 500,
+        "unit": "GPU",
+        "buyer": "Oracle",
+        "seller": null,
+        "source": "install"
+      }
+    ]
+  },
+  {
+    "id": "E79",
+    "question": "How many MI355X GPUs did Meta order and receive?",
+    "group": "stages",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "partial",
+    "quality": "PARTIAL",
+    "expected": [],
+    "events": [
+      {
+        "stage": "shipped",
+        "product": "MI355X",
+        "value": 320,
+        "unit": "GPU",
+        "buyer": "Meta",
+        "seller": "AMD",
+        "source": "contract"
+      }
+    ],
+    "missing": [
+      "ordered"
+    ]
+  },
+  {
+    "id": "E80",
+    "question": "How many N700 CPUs did Amazon order, receive and install?",
+    "group": "stages",
+    "split": "unseen",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "holdout",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "ordered",
+        "product": "N700",
+        "value": 450,
+        "unit": "CPU",
+        "buyer": "Amazon",
+        "seller": "Arm",
+        "source": "service"
+      },
+      {
+        "stage": "shipped",
+        "product": "N700",
+        "value": 420,
+        "unit": "CPU",
+        "buyer": "Amazon",
+        "seller": "Arm",
+        "source": "delivery"
+      },
+      {
+        "stage": "deployed",
+        "product": "N700",
+        "value": 370,
+        "unit": "CPU",
+        "buyer": "Amazon",
+        "seller": null,
+        "source": "delivery"
+      }
+    ]
+  },
+  {
+    "id": "E81",
+    "question": "What exact price did Oracle pay for MI300X in May?",
+    "group": "pricing",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "transaction",
+        "product": "MI300X",
+        "value": 180,
+        "unit": "USD/unit",
+        "buyer": "Oracle",
+        "seller": "AMD",
+        "source": "cash"
+      }
+    ]
+  },
+  {
+    "id": "E82",
+    "question": "What was the Google T900 rental price per hour?",
+    "group": "pricing",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "rental",
+        "product": "T900",
+        "value": 3.5,
+        "unit": "USD/hour",
+        "buyer": null,
+        "seller": "Google",
+        "source": "cloud"
+      }
+    ]
+  },
+  {
+    "id": "E83",
+    "question": "What purchase price was paid for Google T900?",
+    "group": "pricing",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "development",
+    "route": "documents",
+    "strategy": "F",
+    "status": "insufficient",
+    "quality": "BLOCKED",
+    "expected": [],
+    "events": []
+  },
+  {
+    "id": "E84",
+    "question": "What exact price did Microsoft pay for T800 from Google?",
+    "group": "pricing",
+    "split": "unseen",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "holdout",
+    "route": "documents",
+    "strategy": "F",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [],
+    "events": [
+      {
+        "stage": "transaction",
+        "product": "T800",
+        "value": 142.75,
+        "unit": "USD/unit",
+        "buyer": "Microsoft",
+        "seller": "Google",
+        "source": "price-bulletin"
+      }
+    ]
+  },
+  {
+    "id": "E85",
+    "question": "AMD Q1 FY2025 revenue with filings",
+    "group": "verification",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "demo",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "conflict",
+    "quality": "BLOCKED",
+    "expected": [],
+    "events": [],
+    "policy": "enhanced",
+    "inputs": 1,
+    "links": 0,
+    "origin": "conflict"
+  },
+  {
+    "id": "E86",
+    "question": "Google Q1 FY2025 revenue with filings",
+    "group": "verification",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "demo",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "insufficient",
+    "quality": "BLOCKED",
+    "expected": [],
+    "events": [],
+    "policy": "strict",
+    "inputs": 1,
+    "links": 0,
+    "origin": "partial"
+  },
+  {
+    "id": "E87",
+    "question": "NVIDIA Q1 FY2025 revenue with filings",
+    "group": "verification",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "demo",
+    "route": "mixed",
+    "strategy": "Protected",
+    "status": "supported",
+    "quality": "QUALIFIED",
+    "expected": [
+      {
+        "issuer": "NVDA",
+        "metric": "revenue",
+        "value": 25,
+        "period": "2025-01-01/2025-03-31",
+        "unit": "USD"
+      }
+    ],
+    "events": [],
+    "policy": "strict",
+    "inputs": 1,
+    "links": 1,
+    "origin": "independent corroboration"
+  },
+  {
+    "id": "E88",
+    "question": "Google FY2024 revenue",
+    "group": "verified",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "demo",
+    "route": "financial",
+    "strategy": null,
+    "status": "supported",
+    "quality": "VERIFIED",
+    "expected": [
+      {
+        "issuer": "GOOGL",
+        "metric": "revenue",
+        "value": 200,
+        "period": "2024-01-01/2024-12-31",
+        "unit": "USD"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "E89",
+    "question": "Google Q1 FY2024 revenue",
+    "group": "verified",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "demo",
+    "route": "financial",
+    "strategy": null,
+    "status": "supported",
+    "quality": "VERIFIED",
+    "expected": [
+      {
+        "issuer": "GOOGL",
+        "metric": "revenue",
+        "value": 40,
+        "period": "2024-01-01/2024-03-31",
+        "unit": "USD"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "E90",
+    "question": "Google Q4 FY2024 revenue absolute change QoQ",
+    "group": "verified",
+    "split": "extension",
+    "mode": "DEMO",
+    "cutoff": "2025-06-01",
+    "corpus": "demo",
+    "route": "financial",
+    "strategy": null,
+    "status": "supported",
+    "quality": "VERIFIED",
+    "expected": [
+      {
+        "issuer": "GOOGL",
+        "metric": "revenue_absolute_change",
+        "value": 12,
+        "period": "2024-10-01/2024-12-31 vs 2024-07-01/2024-09-30",
+        "unit": "USD"
+      }
+    ],
+    "events": []
+  }
+]

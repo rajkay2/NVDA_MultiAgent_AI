@@ -1,0 +1,320 @@
+{
+  "cutoff": "2025-12-31",
+  "fingerprints": {
+    "AMD": "343507c3ea2d3322007a0e712addbc2e8c694934e15ccb1eae1141e457712e57",
+    "NVDA": "6a46e46dd2ce47da1660c4b316578994447e87aaf77a4508f0f718d7db9133b6",
+    "ARM": "68bd4841ff599779dca7232a1826f75225eba222f35f29f35f372a31c2729394",
+    "GOOGL": "4331a8ced2b2b593b3e5389e69cd6ebe4ab40c9c2ff0d7918834542d739b0709",
+    "OCI": "05dee4f4205717e662f59239049d6a612bb54c459aac160ed0721db5a4c69c3a"
+  },
+  "rubric": {
+    "0": "No assigned relevance. Unlisted passages default to zero.",
+    "1": "Topical only",
+    "2": "Supporting evidence",
+    "3": "Direct evidence for the reference answer"
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "company": "AMD",
+      "question": "Which software stack accompanies the AMD Instinct MI350?",
+      "diverse": false,
+      "answer": "ROCm, specifically ROCm 7 in the AMD announcement.",
+      "grades": {
+        "AMD2": 1,
+        "AMD3": 1,
+        "AMD17": 1,
+        "AMD18": 1,
+        "OCI9": 1,
+        "AMD0": 2,
+        "AMD1": 2,
+        "AMD6": 2,
+        "OCI8": 2,
+        "AMD4": 3
+      }
+    },
+    {
+      "id": "Q02",
+      "company": "AMD",
+      "question": "Which two GPUs make up the Instinct MI350 series in the launch announcement?",
+      "diverse": false,
+      "answer": "MI350X and MI355X.",
+      "grades": {
+        "AMD0": 1,
+        "AMD1": 1,
+        "AMD3": 1,
+        "OCI0": 1,
+        "AMD18": 2,
+        "AMD19": 2,
+        "AMD2": 3
+      }
+    },
+    {
+      "id": "Q03",
+      "company": "AMD",
+      "question": "What energy-efficiency target did AMD set for 2030, and what is the base year?",
+      "diverse": false,
+      "answer": "20 times rack efficiency relative to 2024.",
+      "grades": {
+        "AMD22": 1,
+        "AMD6": 1,
+        "AMD23": 2,
+        "AMD24": 2,
+        "AMD25": 2,
+        "AMD26": 2,
+        "AMD27": 2,
+        "AMD5": 3
+      }
+    },
+    {
+      "id": "Q04",
+      "company": "AMD",
+      "question": "What was AMD’s audited gross margin specifically on MI350 accelerator sales?",
+      "diverse": false,
+      "answer": null,
+      "grades": {
+        "AMD2": 1,
+        "AMD3": 1,
+        "AMD20": 1,
+        "AMD21": 1
+      }
+    },
+    {
+      "id": "Q05",
+      "company": "NVDA",
+      "question": "How does Blackwell connect GPUs with NVLink?",
+      "diverse": true,
+      "answer": "Look for fifth-generation GPU links, the NVL72 interconnect or the eight-GPU HGX B200 board.",
+      "grades": {
+        "NVDA0": 1,
+        "NVDA7": 1,
+        "NVDA9": 2,
+        "NVDA10": 2,
+        "NVDA8": 3,
+        "NVDA11": 3,
+        "NVDA12": 3
+      }
+    },
+    {
+      "id": "Q06",
+      "company": "NVDA",
+      "question": "How many GPUs and Grace CPUs are in a GB200 NVL72 rack?",
+      "diverse": false,
+      "answer": "72 Blackwell GPUs and 36 Grace CPUs.",
+      "grades": {
+        "NVDA8": 1,
+        "NVDA13": 1,
+        "NVDA10": 2,
+        "NVDA12": 2,
+        "NVDA11": 3
+      }
+    },
+    {
+      "id": "Q07",
+      "company": "NVDA",
+      "question": "What mechanisms does the Blackwell RAS engine use to improve uptime?",
+      "diverse": false,
+      "answer": "AI-based preventive diagnostics and reliability forecasting.",
+      "grades": {
+        "NVDA8": 1,
+        "NVDA10": 1,
+        "NVDA7": 2,
+        "NVDA9": 3
+      }
+    },
+    {
+      "id": "Q08",
+      "company": "NVDA",
+      "question": "What was the actual negotiated selling price per B200 GPU paid by Meta?",
+      "diverse": false,
+      "answer": null,
+      "grades": {
+        "NVDA2": 1,
+        "NVDA5": 1,
+        "NVDA12": 1,
+        "NVDA13": 1
+      }
+    },
+    {
+      "id": "Q09",
+      "company": "GOOGL",
+      "question": "Which processor targets AI inference workloads?",
+      "diverse": false,
+      "answer": "Google Ironwood TPU, as described in the Google launch article.",
+      "grades": {
+        "GOOGL6": 1,
+        "NVDA8": 1,
+        "NVDA11": 1,
+        "AMD2": 1,
+        "GOOGL2": 2,
+        "GOOGL4": 2,
+        "GOOGL7": 2,
+        "GOOGL0": 3,
+        "GOOGL1": 3,
+        "GOOGL3": 3,
+        "GOOGL9": 3
+      }
+    },
+    {
+      "id": "Q10",
+      "company": "GOOGL",
+      "question": "Which two chip counts did Google announce for Ironwood configurations?",
+      "diverse": false,
+      "answer": "256 and 9,216 chips.",
+      "grades": {
+        "GOOGL0": 1,
+        "GOOGL2": 1,
+        "GOOGL4": 2,
+        "GOOGL3": 3
+      }
+    },
+    {
+      "id": "Q11",
+      "company": "GOOGL",
+      "question": "What are the per-chip HBM capacity and bandwidth of Ironwood?",
+      "diverse": false,
+      "answer": "192 GB and 7.37 TB/s.",
+      "grades": {
+        "GOOGL4": 1,
+        "GOOGL8": 1,
+        "GOOGL9": 1,
+        "GOOGL3": 2,
+        "GOOGL6": 2,
+        "GOOGL7": 3
+      }
+    },
+    {
+      "id": "Q12",
+      "company": "GOOGL",
+      "question": "Which Ironwood features support large embeddings and distributed computing?",
+      "diverse": true,
+      "answer": "SparseCore for large embeddings and Pathways for distributed execution.",
+      "grades": {
+        "GOOGL1": 1,
+        "GOOGL2": 1,
+        "GOOGL8": 1,
+        "GOOGL3": 2,
+        "GOOGL7": 2,
+        "GOOGL4": 3
+      }
+    },
+    {
+      "id": "Q13",
+      "company": "ARM",
+      "question": "How does Neoverse help customers design custom silicon?",
+      "diverse": true,
+      "answer": "Integrated, verified compute subsystems and partner support for customization.",
+      "grades": {
+        "ARM1": 1,
+        "ARM0": 2,
+        "ARM2": 2,
+        "ARM4": 2,
+        "ARM3": 3,
+        "ARM5": 3
+      }
+    },
+    {
+      "id": "Q14",
+      "company": "ARM",
+      "question": "What performance-per-watt uplift does Neoverse CSS N3 claim over N2?",
+      "diverse": false,
+      "answer": "20 percent.",
+      "grades": {
+        "ARM1": 1,
+        "ARM5": 1,
+        "ARM3": 2,
+        "ARM0": 3,
+        "ARM2": 3
+      }
+    },
+    {
+      "id": "Q15",
+      "company": "ARM",
+      "question": "What performance-per-socket gain does Arm cite for Neoverse CSS V3?",
+      "diverse": false,
+      "answer": "50 percent.",
+      "grades": {
+        "ARM1": 1,
+        "ARM4": 1,
+        "ARM0": 3,
+        "ARM2": 3,
+        "ARM3": 3
+      }
+    },
+    {
+      "id": "Q16",
+      "company": "ARM",
+      "question": "What exact royalty rate did Microsoft agree to pay Arm for each Cobalt CPU?",
+      "diverse": false,
+      "answer": null,
+      "grades": {
+        "ARM3": 1,
+        "ARM4": 1,
+        "ARM5": 1
+      }
+    },
+    {
+      "id": "Q17",
+      "company": "OCI",
+      "question": "How many MI450 GPUs did Oracle announce for its initial deployment?",
+      "diverse": false,
+      "answer": "50,000 planned GPUs. This is an announcement, not a delivery record.",
+      "grades": {
+        "OCI2": 1,
+        "OCI9": 1,
+        "AMD8": 1,
+        "AMD9": 1,
+        "OCI1": 2,
+        "OCI4": 2,
+        "OCI0": 3
+      }
+    },
+    {
+      "id": "Q18",
+      "company": "OCI",
+      "question": "Which GPUs, CPUs and networking components are planned for the OCI Helios racks?",
+      "diverse": true,
+      "answer": "MI450 series, EPYC Venice and Pensando Vulcano.",
+      "grades": {
+        "OCI2": 1,
+        "OCI3": 1,
+        "AMD4": 1,
+        "OCI0": 2,
+        "OCI4": 2,
+        "OCI5": 2,
+        "OCI6": 2,
+        "OCI7": 2,
+        "AMD3": 2,
+        "OCI1": 3
+      }
+    },
+    {
+      "id": "Q19",
+      "company": "OCI",
+      "question": "What features does OCI describe for sharing GPU clusters across tenants?",
+      "diverse": false,
+      "answer": "Partitioning, virtualization and SR-IOV.",
+      "grades": {
+        "OCI4": 1,
+        "OCI7": 1,
+        "OCI9": 2,
+        "OCI8": 3
+      }
+    },
+    {
+      "id": "Q20",
+      "company": "OCI",
+      "question": "What exact discount did Oracle negotiate for MI450 GPUs?",
+      "diverse": false,
+      "answer": null,
+      "grades": {
+        "OCI0": 1,
+        "OCI1": 1,
+        "OCI3": 1,
+        "OCI4": 1,
+        "AMD3": 1,
+        "AMD21": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "ledger": {
+    "family": "issuer",
+    "reviewed": true,
+    "independent": false
+  },
+  "mirror": {
+    "family": "issuer",
+    "reviewed": true,
+    "independent": false
+  },
+  "auditor": {
+    "family": "review",
+    "reviewed": true,
+    "independent": true
+  }
+}

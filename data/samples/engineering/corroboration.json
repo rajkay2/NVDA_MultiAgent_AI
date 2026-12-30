@@ -1,0 +1,38 @@
+[
+  {
+    "id": "example-NVDA-25Q1",
+    "issuer": "NVDA",
+    "origin": "demo-survey",
+    "published": "2025-05-23",
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "scope": "consolidated",
+    "unit": "USD",
+    "tag": "Revenues",
+    "amount": 25
+  },
+  {
+    "id": "example-AMD-25Q1",
+    "issuer": "AMD",
+    "origin": "demo-survey",
+    "published": "2025-05-23",
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "scope": "consolidated",
+    "unit": "USD",
+    "tag": "Revenues",
+    "amount": 74
+  },
+  {
+    "id": "example-GOOGL-25Q1",
+    "issuer": "GOOGL",
+    "origin": "demo-mirror",
+    "published": "2025-05-23",
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "scope": "consolidated",
+    "unit": "USD",
+    "tag": "Revenues",
+    "amount": 50
+  }
+]
