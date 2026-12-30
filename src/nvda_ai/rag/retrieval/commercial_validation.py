@@ -142,13 +142,22 @@ def counts(r, t):
     }
 
 
-def research(root, question, cutoff, mode="DEMO", library=None, *, policy="enhanced"):
+def research(
+    root,
+    question,
+    cutoff,
+    mode="DEMO",
+    library=None,
+    *,
+    policy="enhanced",
+    event_resolver=apply_events,
+):
     if policy not in POLICIES:
         raise ValueError("Unknown verification policy")
     start = perf_counter()
     r, t = assess(root, question, cutoff, mode, library or CommercialSearch(root))
     r.update(policy=policy, events=[])
-    apply_events(r, t)
+    event_resolver(r, t)
     verify_sources(root, r, t, policy)
     if policy == "diagnostic":
         t["diagnostic"] = r.copy()

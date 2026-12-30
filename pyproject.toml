@@ -8,6 +8,7 @@ dependencies = [
     "langgraph>=1,<2",
     "langgraph-checkpoint-sqlite>=3,<5",
     "langchain>=1,<2",
+    "langsmith>=0.18,<1",
     "langchain-openai>=1,<2",
     "openai>=2,<3",
     "pydantic>=2,<3",

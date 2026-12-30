@@ -97,7 +97,7 @@ def evaluate_case(c, r, t):
     return row
 
 
-def run_cases(root, items, lib=None):
+def run_cases(root, items, lib=None, *, retrieve=research):
     lib = lib or CommercialSearch(root)
     rows = []
     packages = {}
@@ -111,7 +111,7 @@ def run_cases(root, items, lib=None):
             if corpus not in collections:
                 collections[corpus] = FixtureSearch(root, corpus)
             search = collections[corpus]
-        r, t = research(
+        r, t = retrieve(
             root,
             c["question"],
             date.fromisoformat(c["cutoff"]),

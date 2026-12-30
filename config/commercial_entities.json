@@ -1,0 +1,49 @@
+{
+  "Oracle": [
+    "OCI",
+    "Oracle Cloud Infrastructure"
+  ],
+  "Amazon": [
+    "AWS",
+    "Amazon Web Services"
+  ],
+  "Meta": [
+    "Meta Platforms"
+  ],
+  "Microsoft": [
+    "MSFT"
+  ],
+  "Google": [
+    "GOOGL",
+    "Alphabet",
+    "Google Cloud"
+  ],
+  "AMD": [
+    "Advanced Micro Devices"
+  ],
+  "NVIDIA": [
+    "NVDA"
+  ],
+  "Arm": [
+    "Arm Holdings"
+  ],
+  "CoreWeave": [],
+  "IBM": [
+    "International Business Machines"
+  ],
+  "Broadcom": [
+    "AVGO"
+  ],
+  "Marvell": [
+    "MRVL"
+  ],
+  "OpenAI": [],
+  "xAI": [],
+  "Anthropic": [],
+  "Dell": [],
+  "HPE": [],
+  "Supermicro": [],
+  "TSMC": [],
+  "Samsung": [],
+  "SK hynix": []
+}
