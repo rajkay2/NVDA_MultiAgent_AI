@@ -70,11 +70,11 @@ class Proposal(BaseModel):
     args: Inputs
 
 
-def build(root, name="qwen3:4b", model=None, *, native=False):
-    tools = tools_for(root)
+def build(root, name="qwen3:4b", model=None, *, native=False, selection_node=None):
+    tools = tools_for(root, compact=selection_node is not None)
     constrained = model is None and not native
     prompt = PROMPT
-    if model is None:
+    if model is None and selection_node is None:
         model = chat(name, False).model_copy(update={"num_predict": 256})
         if native:
             model = model.bind_tools(tools[:-1])
@@ -154,7 +154,7 @@ def build(root, name="qwen3:4b", model=None, *, native=False):
 
     graph = StateGraph(State)
     graph.add_node("ground", prepare)
-    graph.add_node("select", select)
+    graph.add_node("select", selection_node or select)
     graph.add_node("tools", ToolNode(tools, handle_tool_errors=False))
     graph.add_node("observe", observe)
     graph.add_node("finish", finish)
@@ -237,8 +237,8 @@ def finish(state):
     }
 
 
-def run(graph, question, cutoff=date(2025, 6, 1)):
-    observer = LocalTrace()
+def run(graph, question, cutoff=date(2025, 6, 1), *, observer=None):
+    observer = observer or LocalTrace()
     with tracing_context(enabled=False):
         state = graph.invoke(
             {"question": question, "cutoff": cutoff},

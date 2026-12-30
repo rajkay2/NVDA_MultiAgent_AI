@@ -9,7 +9,7 @@ from nvda_ai.rag.retrieval.commercial_validation import research
 from nvda_ai.rag.retrieval.snapshot_replay import Artifact, restore
 
 
-def tools_for(root):
+def tools_for(root, *, compact=False):
     def make(name, description):
         @tool(name, description=description, response_format="content_and_artifact")
         def lookup(issuer: str, metric: str, period: str, runtime: ToolRuntime):
@@ -41,7 +41,15 @@ def tools_for(root):
                 "gaps": report["gaps"],
                 "limitations": report["limitations"],
             }
-            return f"{issuer} {metric} {period} {report['support']}", batch
+            content = f"{issuer} {metric} {period} {report['support']}"
+            if compact and rows:
+                # Only released, replayed observations. Full citations remain in the artifact.
+                content += " | DEMO " + " | ".join(
+                    f"{r['period']} {r['value']:.4f} {r['unit']} {r['decision']}" for r in rows[:2]
+                )
+                if len(rows) > 2:
+                    content += f" | {len(rows) - 2} more in artifact"
+            return content, batch
 
         return lookup
 
