@@ -141,6 +141,7 @@ httpx==0.29.0
     #   langgraph-sdk
     #   mcp
     #   nvda-multiagent-ai
+    #   ollama
     #   openai
 httpx-sse==0.4.3
     # via mcp
@@ -241,11 +242,14 @@ langchain==1.7.1
 langchain-core==1.9.8
     # via
     #   langchain
+    #   langchain-ollama
     #   langchain-openai
     #   langgraph
     #   langgraph-checkpoint
     #   langgraph-prebuilt
     #   langgraph-sdk
+langchain-ollama==1.2.0
+    # via nvda-multiagent-ai
 langchain-openai==1.8.11
     # via nvda-multiagent-ai
 langchain-protocol==0.0.22
@@ -324,6 +328,8 @@ oauthlib==4.0.1
     # via
     #   kubernetes
     #   requests-oauthlib
+ollama==0.6.5
+    # via langchain-ollama
 onnxruntime==1.32.0
     # via chromadb
 openai==2.54.0
@@ -420,6 +426,7 @@ pydantic==2.14.4
     #   langsmith
     #   mcp
     #   nvda-multiagent-ai
+    #   ollama
     #   openai
     #   pydantic-settings
     #   typer

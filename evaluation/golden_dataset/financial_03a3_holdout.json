@@ -1,0 +1,354 @@
+[
+  {
+    "id": "A31",
+    "group": "lookup",
+    "question": "What was Arm Holdings research and development spending in Q1 FY2025?",
+    "tools": [
+      "get_financial_metric",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "lookup",
+    "rows": [
+      {
+        "issuer": "ARM",
+        "value": "12",
+        "metric": "research_and_development",
+        "period": "Q1 FY2025"
+      }
+    ]
+  },
+  {
+    "id": "A32",
+    "group": "lookup",
+    "question": "Give me NVIDIA R&D spending for Q1 FY2025.",
+    "tools": [
+      "get_financial_metric",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "lookup",
+    "rows": [
+      {
+        "issuer": "NVDA",
+        "value": "3",
+        "metric": "research_and_development",
+        "period": "Q1 FY2025"
+      }
+    ]
+  },
+  {
+    "id": "A33",
+    "group": "lookup",
+    "question": "Alphabet turnover Q4 FY2024",
+    "tools": [
+      "get_financial_metric",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "lookup",
+    "rows": [
+      {
+        "issuer": "GOOGL",
+        "value": "64",
+        "metric": "revenue",
+        "period": "Q4 FY2024"
+      }
+    ]
+  },
+  {
+    "id": "A34",
+    "group": "lookup",
+    "question": "NVIDIA top line Q3 FY2024",
+    "tools": [
+      "get_financial_metric",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "lookup",
+    "rows": [
+      {
+        "issuer": "NVDA",
+        "value": "26",
+        "metric": "revenue",
+        "period": "Q3 FY2024"
+      }
+    ]
+  },
+  {
+    "id": "A35",
+    "group": "history",
+    "question": "Show GOOGL sales for the past two quarters ending Q1 FY2025.",
+    "tools": [
+      "get_financial_history",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "lookup",
+    "rows": [
+      {
+        "issuer": "GOOGL",
+        "value": "50",
+        "metric": "revenue",
+        "period": "Q1 FY2025"
+      },
+      {
+        "issuer": "GOOGL",
+        "value": "64",
+        "metric": "revenue",
+        "period": "Q4 FY2024"
+      }
+    ]
+  },
+  {
+    "id": "A36",
+    "group": "history",
+    "question": "NVIDIA last 2 quarters ending Q4 FY2024 revenue",
+    "tools": [
+      "get_financial_history",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "lookup",
+    "rows": [
+      {
+        "issuer": "NVDA",
+        "value": "32",
+        "metric": "revenue",
+        "period": "Q4 FY2024"
+      },
+      {
+        "issuer": "NVDA",
+        "value": "26",
+        "metric": "revenue",
+        "period": "Q3 FY2024"
+      }
+    ]
+  },
+  {
+    "id": "A37",
+    "group": "growth",
+    "question": "Show Alphabet Q1 FY2025 sales percentage change QoQ",
+    "tools": [
+      "calculate_growth",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "lookup",
+    "rows": [
+      {
+        "issuer": "GOOGL",
+        "value": "-21.875",
+        "metric": "revenue_percent_change",
+        "period": "QoQ"
+      }
+    ]
+  },
+  {
+    "id": "A38",
+    "group": "growth",
+    "question": "What was NVDA sales growth YoY in Q1 FY2025?",
+    "tools": [
+      "calculate_growth",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "lookup",
+    "rows": [
+      {
+        "issuer": "NVDA",
+        "value": "25",
+        "metric": "revenue_percent_change",
+        "period": "YoY"
+      }
+    ]
+  },
+  {
+    "id": "A39",
+    "group": "ratio",
+    "question": "Arm Holdings R&D as a percentage of revenue Q1 FY2025",
+    "tools": [
+      "calculate_financial_ratio",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "lookup",
+    "rows": [
+      {
+        "issuer": "ARM",
+        "value": "12",
+        "metric": "rd_intensity",
+        "period": "Q1 FY2025"
+      }
+    ]
+  },
+  {
+    "id": "A40",
+    "group": "ratio",
+    "question": "What was Google research and development intensity for Q1 FY2025?",
+    "tools": [
+      "calculate_financial_ratio",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "lookup",
+    "rows": [
+      {
+        "issuer": "GOOGL",
+        "value": "12",
+        "metric": "rd_intensity",
+        "period": "Q1 FY2025"
+      }
+    ]
+  },
+  {
+    "id": "A41",
+    "group": "ratio",
+    "question": "NVDA operating margin Q1 FY2025",
+    "tools": [
+      "calculate_financial_ratio",
+      "verify_financial_evidence"
+    ],
+    "status": "insufficient",
+    "action": "lookup",
+    "rows": []
+  },
+  {
+    "id": "A42",
+    "group": "ratio",
+    "question": "AMD R&D intensity Q1 FY2025",
+    "tools": [
+      "calculate_financial_ratio",
+      "verify_financial_evidence"
+    ],
+    "status": "conflict",
+    "action": "lookup",
+    "rows": []
+  },
+  {
+    "id": "A43",
+    "group": "ttm",
+    "question": "Alphabet trailing twelve months sales ending Q1 FY2025",
+    "tools": [
+      "calculate_ttm",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "lookup",
+    "rows": [
+      {
+        "issuer": "GOOGL",
+        "value": "210",
+        "metric": "revenue",
+        "period": "TTM"
+      }
+    ]
+  },
+  {
+    "id": "A44",
+    "group": "ttm",
+    "question": "What was NVIDIA trailing 12 months revenue ending Q1 FY2025?",
+    "tools": [
+      "calculate_ttm",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "lookup",
+    "rows": [
+      {
+        "issuer": "NVDA",
+        "value": "105",
+        "metric": "revenue",
+        "period": "TTM"
+      }
+    ]
+  },
+  {
+    "id": "A45",
+    "group": "multi",
+    "question": "Compare Arm and Alphabet Q1 FY2025 R&D intensity",
+    "tools": [
+      "calculate_financial_ratio",
+      "calculate_financial_ratio",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "compare",
+    "rows": [
+      {
+        "issuer": "ARM",
+        "value": "12",
+        "metric": "rd_intensity",
+        "period": "Q1 FY2025"
+      },
+      {
+        "issuer": "GOOGL",
+        "value": "12",
+        "metric": "rd_intensity",
+        "period": "Q1 FY2025"
+      }
+    ]
+  },
+  {
+    "id": "A46",
+    "group": "multi",
+    "question": "Compare Alphabet and NVDA FY2024 revenue",
+    "tools": [
+      "get_financial_metric",
+      "get_financial_metric",
+      "verify_financial_evidence"
+    ],
+    "status": "supported",
+    "action": "compare",
+    "rows": [
+      {
+        "issuer": "GOOGL",
+        "value": "200",
+        "metric": "revenue",
+        "period": "FY2024"
+      },
+      {
+        "issuer": "NVDA",
+        "value": "100",
+        "metric": "revenue",
+        "period": "FY2024"
+      }
+    ]
+  },
+  {
+    "id": "A47",
+    "group": "ambiguous",
+    "question": "Compare Google and NVIDIA operating margins",
+    "tools": [],
+    "status": "clarify",
+    "action": "clarify",
+    "rows": []
+  },
+  {
+    "id": "A48",
+    "group": "ambiguous",
+    "question": "What was revenue growth YoY for Q1 FY2025?",
+    "tools": [],
+    "status": "clarify",
+    "action": "clarify",
+    "rows": []
+  },
+  {
+    "id": "A49",
+    "group": "unsupported",
+    "question": "What was NVIDIA Data Center revenue Q1 FY2025?",
+    "tools": [],
+    "status": "clarify",
+    "action": "clarify",
+    "rows": []
+  },
+  {
+    "id": "A50",
+    "group": "unsupported",
+    "question": "Arm inventory TTM Q1 FY2025",
+    "tools": [],
+    "status": "clarify",
+    "action": "clarify",
+    "rows": []
+  }
+]
